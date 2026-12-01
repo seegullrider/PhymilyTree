@@ -21,7 +21,7 @@
 ## 师承
 
 - 博士导师：[[师承人物 - Gregory S. Engel|Gregory S. Engel]]。[来源](https://justincaram.me/group-announcements-2/) 证据：本人课题组公告称 Gregory Engel 为 Justin 的 former Ph.D adviser。关系类型可信度：高。
-- 博士后课题组负责人：[[人员 - MIT - Moungi Bawendi - c8ddd180|Moungi Bawendi]]。[来源](https://nanocluster.mit.edu/people) 证据：MIT Bawendi 组校友表将 Justin Caram 列 Postdoc（2017），确认为博士后组属，正式导师待核。关系类型可信度：高。
+- 博士后导师：[[人员 - MIT - Moungi Bawendi - c8ddd180|Moungi Bawendi]]。[来源](https://nanocluster.mit.edu/people) 证据：MIT Bawendi 组校友表将 Justin Caram 列 Postdoc（2017），确认为博士后组属，正式导师待核。关系类型可信度：高。 Caram 组 2019-11-23 公告明确称 Bawendi 为 Justin’s post-doc advisor；本人 Biography 确认 MIT 博后及 Bawendi，UCLA 化学与生物化学系目录核任职和研究方向。 [原档 1](https://justincaram.me/group-announcements-2/)
 - 核查边界：本人课题组新闻明确 Engel 为博士导师；MIT Bawendi 组名录将其列博士后，按课题组标注。
 
 <!-- PI-AUTO-SEARCH:START -->

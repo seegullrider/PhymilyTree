@@ -22,8 +22,8 @@
 
 - 博士后候选研究师长：[[师承人物 - Malcolm H. Chisholm|Malcolm H. Chisholm]]。[讲座资料网址](https://esim-project.eu/upcoming-events/rapid-on-demand-curing-of-thermally-cured-thermosets-enabled-by-photothermal-heating) 证据：检索索引摘要称 Lear 曾在 Ohio State 博后阶段受 Chisholm 指导；原网页本次无法打开，身份及具体关系尚须重读原文；关系类型可信度：低（候选线索）。
 
-- 博士阶段课题组负责人：[[师承人物 - Clifford P. Kubiak|Clifford P. Kubiak]]。[来源](https://kubiak.ucsd.edu/alumni.html)
-- 核查边界：Kubiak 组毕业生名单列 Benjamin Lear，PhD 2007，后任 Penn State 化学助理教授；结合[学校资料](https://science.psu.edu/news/lear-awarded-3m-nontenured-faculty-grant)相符，标博士阶段课题组负责人，待论文确认正式导师。Penn State 资料确认 Ohio State 博士后，未注明师长；2025 学校新闻对本科校名与 2012 新闻不一致，不用以判定身份。
+- 博士导师：[[师承人物 - Clifford P. Kubiak|Clifford P. Kubiak]]。[来源](https://kubiak.ucsd.edu/alumni.html) Benjamin James Lear 2007 年 UC San Diego 博士论文题名页列 Clifford P. Kubiak 为委员会主席，致谢称博士导师为 Cliff；结合既有 Kubiak 组毕业生记录，将该简称对应 Kubiak。 [原档 1](https://escholarship.org/content/qt5w99n186/qt5w99n186.pdf)
+- 核查边界：Kubiak 组毕业生名单列 Benjamin Lear，PhD 2007，后任 Penn State 化学助理教授；结合[学校资料](https://science.psu.edu/news/lear-awarded-3m-nontenured-faculty-grant)相符，博士论文致谢及委员会主席记录支持其为博士导师。Penn State 资料确认 Ohio State 博士后，未注明师长；2025 学校新闻对本科校名与 2012 新闻不一致，不用以判定身份。 博士后机构资料存在 Stanford 与 Ohio State 的表述差异，继续核查任职阶段及指导者。
 
 
 <!-- PI-AUTO-SEARCH:START -->

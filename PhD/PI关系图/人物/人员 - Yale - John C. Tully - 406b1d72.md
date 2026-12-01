@@ -33,6 +33,7 @@
 - 核查边界：Chicago 1968 化学物理博士阶段 Berry 按研究师长记录（Cambridge 的 Berry 纪念会议页称 Tully 为其最早的博士生之一，无 advisor 称谓），正式导师称谓与论文署名仍待核；Yale 记 1968–1970 Colorado 与 Yale 博后，Chapman 口述史明确其为 Wolfgang 组博士后，Colorado 阶段指导者和 Wolfgang 正式导师称谓待核。https://chem.yale.edu/profile/john-tully 追查 Chicago 博士论文署名页或本人 CV，核对正式导师职衔。
 
 - 博士生：[[人员 - Emory - James T. Kindt - 8be8d183|James T. Kindt]]。本人 CV 明列 1996 年 9 月至 1999 年 8 月 Yale 博士阶段 Advisor；博士论文签署待核。关系可信度高。 [原档 1](https://scholarblogs.emory.edu/kindtgroup/files/2025/04/jkcv.pdf)
+- 博士后研究者：[[人员 - Rice - Peter J. A. Nordlander - 5f681790|Peter J. A. Nordlander]]。本人自传补充材料 List of Colleagues 的 Research Advisors 一节明确列 Bengt I. Lundqvist 为 doctoral advisor，并将 Avouris、Tully、Langreth 各列为 postdoctoral advisor；材料未逐一对应博士后岗位。 [原档 1](https://ndownloader.figshare.com/files/59378847)
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）
 

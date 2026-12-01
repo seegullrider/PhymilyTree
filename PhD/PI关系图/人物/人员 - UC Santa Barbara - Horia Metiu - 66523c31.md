@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 理论化学|理论化学]] · [[已核实方向 - 量子动力学|量子动力学]] · [[已核实方向 - 表面及催化|表面及催化]]。
 - UCSB 化学与生物化学系教授，研究理论化学与催化。 [来源](https://www.chem.ucsb.edu/people/horia-metiu)
 
+- Metiu 本人履历在 1974 年 MIT 化学博士条目括注 John Ross，并独立列 1974–1975 年 MIT 博士后与 Ross 共事。博士和博士后分别保留阶段研究师长，正式称谓待核。 [原档 1](https://people.chem.ucsb.edu/metiu/horia/)
 ## 师承
 
 - 博士后研究者：[[师承人物 - Ross Eliot Larsen|Ross Eliot Larsen]]。[Larsen 本人 CV](https://experts.colorado.edu/vitas/168576.pdf)在 1998–2001 UCSB 博士后条目明确列 Metiu 为 Advisor；关系类型可信度：高。
@@ -40,5 +41,6 @@
   - [UC Santa Barbara](https://escholarship.org/content/qt3385f4zx/qt3385f4zx.pdf)：Published: last year; Research in science is an open-ended journey of exploration, perseverance, and ... Horia Metiu. ... graduate career and time here at UCSB. ACKNOWLEDGEMENTS Research in science is an open-ended journey of exploration, p（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 页面读取失败 [网页](https://escholarship.org/content/qt3385f4zx/qt3385f4zx.pdf)：；待重试。
 - 已读取来源页 [网页](https://people.chem.ucsb.edu/laverman/leroy/research.html)（2026-11-03T05:12:35.970Z）：Horia Metiu served as an active principle investigator throughout the first five years of PIRE Phase I, along with being the seminar series coordinating faculty member, inviting dozens of high-profile（身份及关系仍待核）。
+- 已读取来源页 [网页](https://people.chem.ucsb.edu/metiu/horia/)（2026-11-19T23:44:46.212Z）：Education: Ph.D. 1974, Chemistry, MIT (John Ross). Career: 1974–75 Postdoctoral fellow with John Ross, MIT.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.sustainability.ucsb.edu/get-involved/faculty-staff/research/renewable-alternative-energy)（2026-11-03T05:12:23.031Z）：Dr. Stucky's research interests include biosystem processes (e.g., blood clotting, cascade chemistry, and hemostasis) and the chemistry associated with the efficient use of energy resources. He has do（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

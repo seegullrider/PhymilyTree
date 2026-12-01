@@ -20,10 +20,10 @@
 
 ## 师承
 
-- 博士阶段研究师长：[[师承人物 - Klaus H. Ploog|Klaus H. Ploog]]。[来源](https://www.matse.psu.edu/roman-engel-herbert-appointed-new-director-paul-drude-institute-solid-state-electronics)
-- 博士阶段研究师长：[[师承人物 - Thorsten Hesjedal|Thorsten Hesjedal]]。[来源](https://www.matse.psu.edu/roman-engel-herbert-appointed-new-director-paul-drude-institute-solid-state-electronics)
+- 博士导师：[[师承人物 - Klaus H. Ploog|Klaus H. Ploog]]。[来源](https://www.matse.psu.edu/roman-engel-herbert-appointed-new-director-paul-drude-institute-solid-state-electronics) Paul-Drude-Institut 所属研究联盟 2006 年报道明确称 Ploog 与 Hesjedal 共同指导该博士论文（betreut）；具体学位文件中的签字职务仍待核。 [原档 1](https://www.fv-berlin.de/infos-fuer/medien-und-oeffentlichkeit/news/carl-ramsauer-preis-fuer-doktorarbeit-am-paul-drude-institut)
+- 博士导师：[[师承人物 - Thorsten Hesjedal|Thorsten Hesjedal]]。[来源](https://www.matse.psu.edu/roman-engel-herbert-appointed-new-director-paul-drude-institute-solid-state-electronics) Paul-Drude-Institut 所属研究联盟 2006 年报道明确称 Ploog 与 Hesjedal 共同指导该博士论文（betreut）；具体学位文件中的签字职务仍待核。 [原档 1](https://www.fv-berlin.de/infos-fuer/medien-und-oeffentlichkeit/news/carl-ramsauer-preis-fuer-doktorarbeit-am-paul-drude-institut)
 - 博士后阶段课题组负责人：[[人员 - UC Santa Barbara - Susanne Stemmer - 8c19735f|Susanne Stemmer]]。[来源](https://stemmer.materials.ucsb.edu/people)
-- 核查边界：Penn State 官方报道称其研究生阶段 under the direction of Klaus H. Ploog 与 Thorsten Hesjedal，标两位博士阶段研究师长；未说明各自正式论文签字角色。UCSB Susanne Stemmer 组官方前成员名录列其为博士后，标博士后阶段课题组负责人；[PDI 访谈](https://www.fv-berlin.de/en/info-for/the-media-and-public/news/wir-wollen-das-ganze-haus-erhellen)确认 2021 年转任，旧 Penn State 页是历史资料。
+- 核查边界：Penn State 官方报道称其研究生阶段 under the direction of Klaus H. Ploog 与 Thorsten Hesjedal，PDI 所属研究联盟同期报道明确二人共同指导博士论文；各自正式论文签字角色仍待核。UCSB Susanne Stemmer 组官方前成员名录列其为博士后，标博士后阶段课题组负责人；[PDI 访谈](https://www.fv-berlin.de/en/info-for/the-media-and-public/news/wir-wollen-das-ganze-haus-erhellen)确认 2021 年转任，旧 Penn State 页是历史资料。 核博士论文正式签字角色及博士后阶段指导职衔。
 
 - 博士阶段研究者：[[人员 - University of Virginia - Nikhil Shukla - 3e72fd19|Nikhil Shukla]]。Penn State 2015 校方同期新闻对该校研究生 Shukla 具名 Roman Engel-Herbert 为 co-advisor，明确是 Penn State 阶段。Notre Dame 学位原卷上的指导职衔仍待核。可信度高。 [来源 1](https://www.psu.edu/news/research/story/strongly-interacting-electrons-wacky-oxide-synchronize-work-brain) · [现任院系原档](https://engineering.virginia.edu/faculty/nikhil-shukla)
 

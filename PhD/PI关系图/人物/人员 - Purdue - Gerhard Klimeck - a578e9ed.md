@@ -29,6 +29,7 @@
 - 复核原档：Purdue 馆藏第 13、22–24 行列 Gerhard Klimeck 为作者，Advisors 栏列 Datta。全名 Supriyo Datta 由此前 Klimeck 本人原访谈佐证。 [原档 1](https://docs.lib.purdue.edu/dissertations/AAI9501721/)
 - 核查边界：本人访谈在描述 Purdue 博士时称 Datta 为 advisor；硕士阶段指导者未混为博士导师。博士后与 Frensley 共事，正式导师称谓待核。 查 UT Dallas 博后正式 advisor 及 Purdue 现任院系。
 
+- 博士后课题组成员：[[人员 - Purdue - Tillmann Kubis - adb560a2|Tillmann Kubis]]。Purdue NEMO5 项目组 2012 年用户手册第 1.3 节明确列 Tillmann Kubis 为 Gerhard Klimeck 组的四位博士后之一。同组人物履历列其 2010–2011 年在 Purdue 任 NEMO5 博士后研究员。记博士后课题组负责人，正式导师职衔仍待核。 [原档 1](https://engineering.purdue.edu/gekcogrp/software-projects/nemo5/nemo5_manual.pdf) · [原档 2](https://engineering.purdue.edu/gekcogrp/research-group/TillmannKubis/bio.php)
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）
 

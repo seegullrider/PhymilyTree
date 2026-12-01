@@ -21,7 +21,9 @@
 ## 师承
 
 - 教育和博士后经历：[本人履历](https://www.physics.uci.edu/sites/default/files/Fischer_shortbio_April%205_2017.pdf#page=2)列 TU Munich 物理博士及 University of Augsburg 物理研究所 1993 年 5 月至 1994 年 3 月的博士后；简历所列博士日期 1993 年 7 月 26 日与博士后开始时间重叠，原因待核。[Berkeley Lab 机构简介](https://materialssciences.lbl.gov/profile/pjfischer/)独立确认其 1993 年 TU Munich 博士、UCSC 兼职教授及纳米磁性研究。
-- 核查边界：博士与 Augsburg 博士后导师均未在上述履历中指明，仍需查博士论文或其他原始记录；需排除同名研究者。 奥地利科学院同名 Peter Fischer 是 Detector Development 的 PhD Student；Berkeley Lab 与 UCSC 的 Peter Fischer 是 1993 TU Munich 物理博士、Berkeley Lab 材料科学部主任及 UCSC 物理兼职教授，系不同人员。 [奥地利科学院同名档](https://www.oeaw.ac.at/en/mbi/the-institute/staff-members/staff/peter-fischer) · [Berkeley Lab 本人档](https://materialssciences.lbl.gov/profile/pjfischer/)
+- 博士导师：[[师承人物 - Paul Kienle|Paul Kienle]]。Peter Fischer 本人 Berkeley Lab 履历列 1993 年 TU Munich 博士 supervisor 为 Paul Kienle；同页将其 1989–1993 博士生阶段列于 Gisela Schütz 组。 [原档 1](https://pjfischer.lbl.gov/home/curriculum-vitae)
+- 博士课题组负责人：[[师承人物 - Gisela Schütz|Gisela Schütz]]。Peter Fischer 本人 Berkeley Lab 履历列 1993 年 TU Munich 博士 supervisor 为 Paul Kienle；同页将其 1989–1993 博士生阶段列于 Gisela Schütz 组。 [原档 1](https://pjfischer.lbl.gov/home/curriculum-vitae)
+- 核查边界：本人 CV 明确列 Paul Kienle 为博士 supervisor、Gisela Schütz 为博士课题组负责人；Augsburg 博后导师待核。 奥地利科学院同名 Peter Fischer 是 Detector Development 的 PhD Student；Berkeley Lab 与 UCSC 的 Peter Fischer 是 1993 TU Munich 物理博士、Berkeley Lab 材料科学部主任及 UCSC 物理兼职教授，系不同人员。 [奥地利科学院同名档](https://www.oeaw.ac.at/en/mbi/the-institute/staff-members/staff/peter-fischer) · [Berkeley Lab 本人档](https://materialssciences.lbl.gov/profile/pjfischer/) 继续核 Augsburg 博士后导师，并核博士论文扉页。
 
 
 <!-- PI-AUTO-SEARCH:START -->

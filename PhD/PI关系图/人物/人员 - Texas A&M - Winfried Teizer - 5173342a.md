@@ -20,9 +20,9 @@
 
 ## 师承
 
-- 博士阶段课题组负责人：[[师承人物 - Robert B. Hallock|Robert B. Hallock]]。[来源](https://people.umass.edu/~rbhome/Students.htm) 证据：UMass 的 Hallock Group 博士毕业生名录列 Teizer 1998 年博士和论文题目；另一系通讯中 Hallock 亲称 Teizer 是其研究生，论文正式导师职衔仍须核原始论文；关系类型可信度：高。
+- 博士导师：[[师承人物 - Robert B. Hallock|Robert B. Hallock]]。[来源](https://people.umass.edu/~rbhome/Students.htm) 证据：UMass 的 Hallock Group 博士毕业生名录列 Teizer 1998 年博士和论文题目；另一系通讯中 Hallock 亲称 Teizer 是其研究生，论文正式导师职衔仍须核原始论文；关系类型可信度：高。 Hallock 本人 CV 将所链接的 33 人名录明确称为其指导的研究生。该名录具名 Winfried Teizer，列 1998 年 UMass 博士及论文 4He Adsorption to Fullerenes，由两份一手资料共同确认博士指导关系。 [原档 1](https://people.umass.edu/~rbhome/Vitae.htm) · [原档 2](https://people.umass.edu/~rbhome/Students.htm)
 - 博士后阶段研究师长：[[人员 - UC San Diego - Robert C. Dynes - dcc17369|Robert C. Dynes]]。[来源](https://people.umass.edu/~rbhome/Students.htm) 证据：Hallock Group 毕业生名录列 Teizer 的第一职位为 Postdoc (Robert Dynes), UC San Diego；可确认博士后关联，未单独声明正式指导职衔；关系类型可信度：高。
-- 核查边界：Hallock 的正式论文导师职衔和 Dynes 的正式博士后指导职衔仍待进一步核实；Tohoku 公开履历另列 1998 至 2001 年加州大学博士后。
+- 核查边界：Hallock 本人 CV 和指导名录确认其博士指导关系。Dynes 的正式博士后指导职衔仍待核。Tohoku 公开履历另列 1998 至 2001 年加州大学博士后。
 
 
 <!-- PI-AUTO-SEARCH:START -->
@@ -36,4 +36,6 @@
   - [ALIGNMENT OF MICRO-CRYSTALS OF MN12-ACETATE AND DIRECT](https://oaktrust.library.tamu.edu/bitstream/handle/1969.1/ETD-TAMU-2574/SEO-DISSERTATION.pdf?isAllowed=y&sequence=1)：Published: 7 months ago; Physics Department at Texas A&M University. ... My Ph.D. advisor, Winfried Teizer, allowed me to pursue my own research interests ... Thanks also go to Meenakshi Viswanathan, our postdoctoral researcher, for her hel（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 已读取来源页 [网页](https://artsci.tamu.edu/physics-astronomy/contact/profiles/winfried-teizer.html)（2026-11-03T04:32:07.240Z）：Dr. Winfried Teizer leads the NanoLab in the Physics Department of Texas A&M University, which is working on various projects in the general areas of biomolecular motility, molecular nanomagnets, spin（身份及关系仍待核）。
 - 页面读取失败 [网页](https://oaktrust.library.tamu.edu/bitstream/handle/1969.1/ETD-TAMU-2574/SEO-DISSERTATION.pdf?isAllowed=y&sequence=1)：(429) Too Many Requests；待重试。
+- 已读取来源页 [网页](https://people.umass.edu/~rbhome/Students.htm)（2026-11-19T20:40:13.435Z）：Hallock Group Ph.D. Recipients: Winfried Teizer, thesis defense 8/19/98, degree 9/1/98, 4He Adsorption to Fullerenes.（身份及关系仍待核）。
+- 已读取来源页 [网页](https://people.umass.edu/~rbhome/Vitae.htm)（2026-11-19T20:40:13.433Z）：Robert B. Hallock, Vitae: “A list of 33 graduate students supervised” links to Students.htm.（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 超材料|超材料]] · [[已核实方向 - 纳米光子学|纳米光子学]] · [[已核实方向 - 量子光学|量子光学]]。
 - Purdue 电气与计算机工程教授，研究超材料、光子学及光与物质相互作用。 [来源](https://www.zeplerinstitute.ac.uk/sites/www.zeplerinstitute.ac.uk/files/metamaterials_grandday4Sep_web.pdf)
 
+- Yale 的 A. Douglas Stone 课题组官网在 Former Members 栏列 Evgenii Narimanov（Moscow 1995 年博士），与此前 Yale 课题组关系一致。该名单未列任用日期或正式导师职衔。Bell Labs 博后指导者仍待核。 [原档 1](https://www.eng.yale.edu/stonegroup/members.html)
 ## 师承
 
 - 博士生：[[人员 - Purdue - Zubin Jacob - a6ecb117|Zubin Jacob]]。[来源](https://docs.lib.purdue.edu/dissertations/AAI3444795/) 证据：Purdue 学位论文记录将 Jacob 论文的 Advisors 列为 Narimanov；Purdue 发表的新闻稿确认其为同校 ECE 的 Evgenii Narimanov：https://www.eurekalert.org/news-releases/568398。；关系类型可信度：高。
@@ -41,4 +42,5 @@
 - 页面读取失败 [网页](https://engineering.purdue.edu/ECE/Academics/Graduates/Research/People/ptProfile?group_id=2571&resource_id=28040)：Cache miss；待重试。
 - 已读取来源页 [网页](https://engineering.purdue.edu/ECE/People/Faculty/Awards/ptProfile?resource_id=28040)（2026-11-03T03:20:43.503Z）：# Evgenii Narimanov - Elmore Family School of Electrical and Computer Engineering - Purdue University © 2026 Purdue University†www.purdue.edu | An equal access/equal opportunity university†www.purdue.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://engineering.purdue.edu/ECE/menus/People/Faculty/ptProfile?group_id=2571&resource_id=28040)（2026-11-03T03:20:55.780Z）：# Evgenii Narimanov - Elmore Family School of Electrical and Computer Engineering - Purdue University © 2026 Purdue University†www.purdue.edu | An equal access/equal opportunity university†www.purdue.（身份及关系仍待核）。
+- 已读取来源页 [网页](https://www.eng.yale.edu/stonegroup/members.html)（2026-11-19T18:40:14.989Z）：A. Douglas Stone Research Group, Yale University — Former Members: Evgenii Narimanov (Ph.D. Moscow ’95).（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

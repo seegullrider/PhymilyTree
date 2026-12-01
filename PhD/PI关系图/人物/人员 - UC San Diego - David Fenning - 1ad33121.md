@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 半导体缺陷|半导体缺陷]] · [[已核实方向 - 太阳能材料|太阳能材料]] · [[已核实方向 - 光电化学|光电化学]] · [[已核实方向 - X 射线表征|X 射线表征]]。
 - 化学与纳米工程教授，研究能量转换材料、半导体缺陷与界面。 [来源](https://fenningresearchgroup.com/people/)
 
+- MIT 电化学能源实验室校友名录在博士后栏目具名 David Fenning，为本人履历所述博后阶段补充组档。保留 Yang Shao-Horn 阶段研究师长。 [原档 1](https://eel.mit.edu/alumni/)
 ## 师承
 
 - 博士导师：[[师承人物 - Tonio Buonassisi|Tonio Buonassisi]]。[MIT 博士论文目录](https://dspace.mit.edu/entities/publication/3ba48f6b-43c5-48ba-9804-4213c28a49e5) 证据：2013 年 Ph.D. 论文作者 David P. Fenning，Advisor(s) 明列 Tonio Buonassisi。关系类型可信度：高。
@@ -34,6 +35,7 @@
 - 检索类型：博士及博士后；检索时间：2026-11-03T09:24:57.680Z
   - [UC San Diego](https://escholarship.org/content/qt8rk4g5vp/qt8rk4g5vp.pdf?t=rdmah9)：Published: 1.7 years ago; First of all, I would like to thank my advisor, Professor David P. ... continuous support of my PhD journey, his patience, trust, motivation, enthusiasm, and immense ... Besides my advisor, I would like to thank th（摘要未见完整姓名，须核对；关系未判定，可信度未评估）
   - [David P. Fenning](https://fenningresearchgroup.com/wp-content/uploads/2015/01/dpfenning_cv_ext_UCSD_110116.pdf)：Published: 10.0 years ago; David P. ... fenningresearchgroup.com ... Assistant Professor, Nanoengineering Department, UC San Diego ... UC Carbon Neutrality Initiative fellowship Mentor, PhD mentee Yanqi Luo, 2015 ... MIT/Battelle Postdoctor（摘要未见完整姓名，须核对；关系未判定，可信度未评估）
+- 已读取来源页 [网页](https://eel.mit.edu/alumni/)（2026-11-19T22:44:37.783Z）：Electrochemical Energy Laboratory, Alumni: David Fenning.（身份及关系仍待核）。
 - 页面读取失败 [网页](https://escholarship.org/content/qt8rk4g5vp/qt8rk4g5vp.pdf?t=rdmah9)：；待重试。
 - 页面读取失败 [网页](https://fenningresearchgroup.com/wp-content/uploads/2015/01/dpfenning_cv_ext_UCSD_110116.pdf)：(404) Not Found；需另找可访问的原始来源。
 - 已读取来源页 [网页](https://jacobs.ucsd.edu/node/3546)（2026-11-03T09:25:03.421Z）：David Fenning joined the Department of NanoEngineering at UC San Diego as an assistant professor in 2015. Prior to this, he was an MIT/Battelle postdoctoral fellow in solar-to-fuels photoelectrochemis（身份及关系仍待核）。

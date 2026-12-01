@@ -23,7 +23,7 @@
 - 本科论文受指导者：[[人员 - Brown - Brenda M. Rubenstein - ce4044b2|Brenda M. Rubenstein]]。其本人 CV 在 Brown 本科阶段列 Stratt 为 Thesis Advisor；不是博士导师关系。[本人 CV，第 2 页](https://vivo.brown.edu/docs/b/brubenst_cv.pdf?dt=435714187#page=2)
 - 博士生：[[师承人物 - Ross Eliot Larsen|Ross Eliot Larsen]]。[Larsen 本人 CV](https://experts.colorado.edu/vitas/168576.pdf)在 Brown 1998 年物理博士论文条目明确列 Stratt 为 Advisor；关系类型可信度：高。
 - 博士生：[[人员 - Florida State - Vladimir Dobrosavljević - c91dfc54|Vladimir Dobrosavljević]]。[来源](https://library.brown.edu/theses/theses.php?advisorid=1204&task=search)
-- 博士阶段课题组负责人：[[师承人物 - William H. Miller|William H. Miller]]。[Miller 组校友名录](https://www.tandfonline.com/doi/pdf/10.1080/00268976.2012.693254)列 Richard M. Stratt、1979，与[本人 CV](https://vivo.brown.edu/docs/r/rstratt_cv.pdf?dt=252110191)所列 Berkeley 1979 年博士及研究方向一致。名录支持博士阶段组属，论文正式导师字段仍待查。
+- 博士阶段研究师长：[[师承人物 - William H. Miller|William H. Miller]]。[Miller 组校友名录](https://www.tandfonline.com/doi/pdf/10.1080/00268976.2012.693254)列 Richard M. Stratt、1979，与[本人 CV](https://vivo.brown.edu/docs/r/rstratt_cv.pdf?dt=252110191)所列 Berkeley 1979 年博士及研究方向一致。名录支持博士阶段组属，论文正式导师字段仍待查。 Stratt 1979 年 Berkeley 博士论文致谢感谢 William Miller 的指导；既有 Miller 组校友名录和本人履历支持身份及阶段。正式论文导师字段仍待核。 [原档 1](https://escholarship.org/content/qt2f65b6kj/qt2f65b6kj_noSplash_f96a627ef919afd759233c935616a750.pdf)
 - 博士后候选关系：[[师承人物 - David Chandler|David Chandler]]。Illinois 1979–1980 博士后研究助理、1980 NSF 博后研究助理；Brown 档案列 1981 年与 Chandler、Holmgren 合著。Chandler 的指导仅为候选，待核档案。[Brown 本人档案](https://vivo.brown.edu/display/rstratt) [候选线索](https://academictree-staging.thetransmitter.org/mis/peopleinfo.php?pid=65014)
 - 核查边界：Berkeley 1979 博士及 William H. Miller 博士阶段课题组归属已交叉核对。博士论文导师字段与 Illinois 博士后正式指导者待查。
 

@@ -20,8 +20,9 @@
 
 ## 师承
 
-- 博士阶段课题组负责人：[[师承人物 - Peter Vogl|Peter Vogl]]。[来源](https://nanohub.org/resources/8613/download/Diss_tkubis_final_print.pdf) 证据：博士论文首页注明 Vogl 教席与第一评审，致谢说明其在 Vogl 教席进行研究；本人主页称 2009 年与 Vogl 完成博士。；关系类型可信度：高。
-- 核查边界：论文与本人主页确认 Vogl 为博士阶段研究组负责人及第一评审，尚无明确 adviser 原文，暂不提高为正式论文导师；2010 年 Purdue 博士后阶段导师待查。
+- 博士阶段研究师长：[[师承人物 - Peter Vogl|Peter Vogl]]。[来源](https://nanohub.org/resources/8613/download/Diss_tkubis_final_print.pdf) 证据：博士论文首页注明 Vogl 教席与第一评审，致谢说明其在 Vogl 教席进行研究；本人主页称 2009 年与 Vogl 完成博士。；关系类型可信度：高。 Kubis 的 2009 年 TUM 博士论文题页列 Peter Vogl 教席和第一评审。末页致谢明确描述 Vogl 提供研究机会、支持其自主选择非平衡格林函数方法，并通过讨论解决研究问题。记录博士阶段研究师长，正式论文导师职衔待核。 [原档 1](https://nanohub.org/resources/8613/download/Diss_tkubis_final_print.pdf)
+- 博士后课题组负责人：[[人员 - Purdue - Gerhard Klimeck - a578e9ed|Gerhard Klimeck]]。Purdue NEMO5 项目组 2012 年用户手册第 1.3 节明确列 Tillmann Kubis 为 Gerhard Klimeck 组的四位博士后之一。同组人物履历列其 2010–2011 年在 Purdue 任 NEMO5 博士后研究员。记博士后课题组负责人，正式导师职衔仍待核。 [原档 1](https://engineering.purdue.edu/gekcogrp/software-projects/nemo5/nemo5_manual.pdf) · [原档 2](https://engineering.purdue.edu/gekcogrp/research-group/TillmannKubis/bio.php)
+- 核查边界：论文题页列 Vogl 为第一评审，致谢明确写出其对研究的实际指导，标为博士阶段研究师长。正式论文导师职衔待核。Purdue 博士后课题组负责人已由当时项目手册核为 Gerhard Klimeck，正式导师职衔待核。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）
@@ -36,6 +37,8 @@
   - [Members | Kubis group](https://www.group.tkubis.com/members)：Crawled: 3 weeks ago; TILLMANN KUBIS ... PHD STUDENT ... West Lafayette, Purdue University 47907 ##### People（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 已读取来源页 [网页](https://engineering.purdue.edu/ECE/People/Faculty/ptProfile?group_id=2571&resource_id=164638)（2026-11-03T07:23:00.459Z）：# Tillmann Kubis - Elmore Family School of Electrical and Computer Engineering - Purdue University © 2026 Purdue University†www.purdue.edu | An equal access/equal opportunity university†www.purdue.edu（身份及关系仍待核）。
 - 页面读取失败 [网页](https://engineering.purdue.edu/gekcogrp/research-group/TillmannKubis/bio.php)：(429) Too Many Requests；待重试。
+- 已读取来源页 [网页](https://engineering.purdue.edu/gekcogrp/software-projects/nemo5/nemo5_manual.pdf)（2026-11-19T18:40:14.989Z）：Sebastian Steiger, NEMO5 User Manual, May 17, 2012, section 1.3. “NEMO5 was started by the 4 post-docs (in alphabetical order) Tillmann Kubis, Hong-Hyun Park, Michael Povolotskyi and Sebastian Steiger（身份及关系仍待核）。
+- 已读取来源页 [网页](https://nanohub.org/resources/8613/download/Diss_tkubis_final_print.pdf)（2026-11-19T19:36:37.106Z）：Tillmann Christoph Kubis, Quantum transport in semiconductor nanostructures, TUM, 2009. Title page: Peter Vogl, first examiner. Acknowledgement, p. 253: Vogl offered the author freedom to choose the r（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.group.tkubis.com/members)（2026-11-03T07:24:22.175Z）：Image: ^3A85D3D114D6992DA601EC6FFED625E7BA5D2B864418FF559D^pimgpsh_fullsize_distr_edited_edited_edited.jpg†static.wixstatic.com Image: ^7DCC0FB5CC1A3B56006367A7176EF866AF10A23†static.wixstatic.com（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.tkubis.com/about-me)（2026-11-03T07:22:47.924Z）：Thesis Title: Quantum transport in semiconductor nanostructures My work embraces developing and implementing new computational methods in the framework nanodevice and quantum transport modeling for es（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

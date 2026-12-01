@@ -23,9 +23,10 @@
 
 - 博士生：[[人员 - University of Florida - Jiabin Yu - cb776233|Jiabin Yu]]。Iowa State 讲座简介明确 2020 Penn State 博士研究 under supervision of Chao-Xing Liu；正式论文 advisor 字段待核。 [UF 本人页](https://phys.ufl.edu/directory/jiabin-yu/)；[本人履历](https://people.clas.ufl.edu/yujiabin/group-members/)；[独立原始页面](https://www.physastro.iastate.edu/event/2024/cmt-search-jiabin-yuprinceton-university) Iowa State 物理系讲者原档第 73 行将 Chao-Xing Liu 的 supervision 直接对应 Jiabin Yu 2020 年 Penn State 物理博士。本人 UF 履历和现任院系档独立核对姓名、学位及时间；论文委员会签署字段仍待核。 [原档 1](https://www.physastro.iastate.edu/event/2024/cmt-search-jiabin-yuprinceton-university) · [原档 2](https://phys.ufl.edu/directory/jiabin-yu/) · [原档 3](https://people.clas.ufl.edu/yujiabin/group-members/)
 
-- 博士后阶段研究师长：[[师承人物 - Björn Trauzettel|Björn Trauzettel]]。[来源](https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1132280/prof-dr-chaoxing-liu)
-- 博士后阶段研究师长：[[师承人物 - Laurens W. Molenkamp|Laurens W. Molenkamp]]。[来源](https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1132280/prof-dr-chaoxing-liu)
-- 核查边界：香港大学讲座简介列清华 2009 物理博士与 2009–2011 Würzburg Humboldt 博士后。基金会列 Trauzettel 和 Molenkamp 为资助期 host，均标博士后阶段研究师长；博士导师未证实。本人主页本轮返回 502，后续可按退避重试。
+- 博士后导师：[[师承人物 - Björn Trauzettel|Björn Trauzettel]]。[来源](https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1132280/prof-dr-chaoxing-liu) 清华大学人物报道将 Würzburg 博士后阶段的 Laurens Molenkamp 和 Bjoern Trauzettle 列为合作导师；既有 Humboldt 档案列两人为 host，英文拼写据 Humboldt 档案。 [原档 1](https://www.tsinghua.edu.cn/info/1816/73333.htm)
+- 博士后导师：[[师承人物 - Laurens W. Molenkamp|Laurens W. Molenkamp]]。[来源](https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1132280/prof-dr-chaoxing-liu) 清华大学人物报道将 Würzburg 博士后阶段的 Laurens Molenkamp 和 Bjoern Trauzettle 列为合作导师；既有 Humboldt 档案列两人为 host，英文拼写据 Humboldt 档案。 [原档 1](https://www.tsinghua.edu.cn/info/1816/73333.htm)
+- 博士导师：[[师承人物 - 朱邦芬|朱邦芬]]。清华大学人物报道称刘朝星 2003 年起在高等研究院攻读博士并师从朱邦芬，正文明确称其为导师；物理系校友报道与此一致。 [原档 1](https://www.tsinghua.edu.cn/info/1816/73333.htm) · [原档 2](https://www.phys.tsinghua.edu.cn/xqwz/info/1045/2087.htm)
+- 核查边界：香港大学讲座简介列清华 2009 物理博士与 2009–2011 Würzburg Humboldt 博士后。基金会列 Trauzettel 和 Molenkamp 为资助期 host，清华报道称两人为博士后合作导师，博士导师为朱邦芬。本人主页本轮返回 502，后续可按退避重试。
 
 
 <!-- PI-AUTO-SEARCH:START -->

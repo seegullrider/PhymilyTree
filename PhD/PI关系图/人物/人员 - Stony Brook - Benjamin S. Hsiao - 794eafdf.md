@@ -21,10 +21,10 @@
 ## 师承
 
 - 博士导师：[[师承人物 - Montgomery T. Shaw|Montgomery T. Shaw]]。[来源](https://polymer.ims.uconn.edu/tag/benjamin-s-hsaio/) 证据：UConn 聚合物项目校友文章记其 1987 年博士在 Ed Samulski 与 Montgomery Shaw 指导下完成，并明确称 Shaw 为共同导师；关系类型可信度：高。
-- 博士阶段研究师长：[[人员 - UNC Chapel Hill - Edward T. Samulski（荣休） - 9d272b4c|Edward T. Samulski]]。[来源](https://polymer.ims.uconn.edu/tag/benjamin-s-hsaio/) 证据：UConn 研究所校友文章直接称其博士受 Ed Samulski 与 Montgomery Shaw 指导；该文对 Samulski 未明确写正式导师称谓；关系类型可信度：高。
-- 博士后阶段研究师长：[[师承人物 - Richard S. Stein|Richard S. Stein]]。[来源](https://wwwcourses.sens.buffalo.edu/ce435/ChuHsiao2001.pdf) 证据：本人合著 Chemical Reviews 文章作者简介称 1987—1989 年在 Massachusetts 作为博士后与 Richard S. Stein 和 H. Henning Winter 共事；关系类型可信度：高。
-- 博士后阶段研究师长：[[师承人物 - H. Henning Winter|H. Henning Winter]]。[来源](https://wwwcourses.sens.buffalo.edu/ce435/ChuHsiao2001.pdf) 证据：本人合著 Chemical Reviews 文章作者简介称 1987—1989 年在 Massachusetts 作为博士后与 Richard S. Stein 和 H. Henning Winter 共事；关系类型可信度：高。
-- 核查边界：Samulski 的正式论文导师称谓和两位博士后师长的正式称谓待论文或直接资料进一步核实。
+- 博士导师：[[人员 - UNC Chapel Hill - Edward T. Samulski（荣休） - 9d272b4c|Edward T. Samulski]]。[来源](https://polymer.ims.uconn.edu/tag/benjamin-s-hsaio/) 证据：UConn 研究所校友文章直接称其博士受 Ed Samulski 与 Montgomery Shaw 指导；该文对 Samulski 未明确写正式导师称谓；关系类型可信度：高。 本人 Stony Brook 托管 CV 第 1 页明确列 E. T. Samulski 与 M. T. Shaw 为 1987 年博士论文导师，R. S. Stein 与 H. H. Winter 为 1987–1989 年 UMass 博士后 Advisors。 [原档 1](https://www.stonybrook.edu/commcms/chemistry/images/Ben%20Hsiao%20full%20CV-2024.pdf)
+- 博士后导师：[[师承人物 - Richard S. Stein|Richard S. Stein]]。[来源](https://wwwcourses.sens.buffalo.edu/ce435/ChuHsiao2001.pdf) 证据：本人合著 Chemical Reviews 文章作者简介称 1987—1989 年在 Massachusetts 作为博士后与 Richard S. Stein 和 H. Henning Winter 共事；关系类型可信度：高。 本人 Stony Brook 托管 CV 第 1 页明确列 E. T. Samulski 与 M. T. Shaw 为 1987 年博士论文导师，R. S. Stein 与 H. H. Winter 为 1987–1989 年 UMass 博士后 Advisors。 [原档 1](https://www.stonybrook.edu/commcms/chemistry/images/Ben%20Hsiao%20full%20CV-2024.pdf)
+- 博士后导师：[[师承人物 - H. Henning Winter|H. Henning Winter]]。[来源](https://wwwcourses.sens.buffalo.edu/ce435/ChuHsiao2001.pdf) 证据：本人合著 Chemical Reviews 文章作者简介称 1987—1989 年在 Massachusetts 作为博士后与 Richard S. Stein 和 H. Henning Winter 共事；关系类型可信度：高。 本人 Stony Brook 托管 CV 第 1 页明确列 E. T. Samulski 与 M. T. Shaw 为 1987 年博士论文导师，R. S. Stein 与 H. H. Winter 为 1987–1989 年 UMass 博士后 Advisors。 [原档 1](https://www.stonybrook.edu/commcms/chemistry/images/Ben%20Hsiao%20full%20CV-2024.pdf)
+- 核查边界：本人 CV 明确列两位博士论文导师和两位博士后导师。
 
 
 <!-- PI-AUTO-SEARCH:START -->

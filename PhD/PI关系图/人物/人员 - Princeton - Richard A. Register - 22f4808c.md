@@ -21,7 +21,7 @@
 ## 师承
 
 - 博士后研究者：[[人员 - Ohio State - Lauren Taylor - 6d67251e|Lauren Taylor]]。[来源](https://people.engineering.osu.edu/media/document/2024-08-26/2024-08-lauren-w-taylor.pdf)
-- 博士课题组成员：[[人员 - Princeton - Yueh-Lin (Lynn) Loo - b4cab7b0|Yueh-Lin (Lynn) Loo]]。[来源](https://rarpolymer.princeton.edu/research/completed-projects/crystallization-early)
+- 博士生：[[人员 - Princeton - Yueh-Lin (Lynn) Loo - b4cab7b0|Yueh-Lin (Lynn) Loo]]。[来源](https://rarpolymer.princeton.edu/research/completed-projects/crystallization-early) Princeton 校方问答中，Yueh-Lin Loo 回忆 Princeton 博士阶段时明确称 Rick Register 为 my adviser。 [原档 1](https://research.princeton.edu/news/womens-history-month-engineering-faculty-and-alumnae-reflections)
 - 博士导师：[[师承人物 - Stuart Cooper|Stuart Cooper]]。[来源](https://materials.princeton.edu/symposium-2025/speakers) 本人 CV 列 1989 Wisconsin–Madison 化学工程博士及 Stuart L. Cooper。ACS PMSE 名录的 1992 获奖行在 Advisor(s) 栏具名 Stuart Cooper。 [ACS 历届获奖与导师表](https://pmsedivision.org/graduate-research-award/) · [Princeton 托管本人 CV，第 1 页](https://cbe.princeton.edu/document/1171)
 - 核查边界：本人 CV 从 1989 年博士列至 1990 年 1 月 Princeton 助理教授，履历未单列博后任用。 继续追查 Wisconsin 论文原卷和博士毕业后的同期履历。[ACS 历届获奖与导师表](https://pmsedivision.org/graduate-research-award/) · [Princeton 托管本人 CV，第 1 页](https://cbe.princeton.edu/document/1171)
 

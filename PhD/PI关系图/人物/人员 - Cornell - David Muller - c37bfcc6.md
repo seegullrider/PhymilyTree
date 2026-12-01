@@ -19,6 +19,7 @@
 - 研究方向：[[已核实方向 - 电子显微学|电子显微学]] · [[已核实方向 - 二维量子材料|二维量子材料]] · [[已核实方向 - 原子尺度表征|原子尺度表征]]。
 - Cornell 应用与工程物理教授；Cornell 校方报道明确 John Silcox 是他的博士导师。[教师页](https://www.engineering.cornell.edu/faculty-directory/david-anthony-muller)；[Cornell 报道](https://news.cornell.edu/stories/2024/05/john-silcox-emeritus-engineering-professor-dies-88)
 
+- Microanalysis Society 的 2016 年获奖档记其取得 Cornell 博士学位后在 Bell Labs 任六年 Member of Technical Staff，再回 Cornell 任教。该职称未明示博后任用，授位至入职间的时段和博后导师仍待核。 [原档 1](https://the-mas.org/awards/peter-duncumb-award/2016-david-muller/)
 ## 师承
 
 - 博士生：[[人员 - UC Irvine - Huolin Xin - 7b871494|Huolin Xin]]。[来源](https://cpb-us-e2.wpmucdn.com/sites.uci.edu/dist/e/1492/files/2021/01/Academic-Senate-2020-21-Distinguished-Faculty-Awards-Event-Program.pdf) 证据：UCI 颁奖活动本人自述称其 Cornell 博士期间在 David Muller 指导下工作并称其为 my advisor。；关系类型可信度：高。
@@ -47,5 +48,6 @@
 - 已排除来源页 [网页](https://about.uq.edu.au/experts/1079?page=1&wpmobileexternal=true)：已人工核实属于数据库外其他同名者：David A. Muller，University of Queensland 化学与分子生物科学研究员。该机构原档列 UQ 博士及分子生物科学。Cornell David Anthony Muller 的 Cornell 物理博士和应用物理电子显微学履历属于另一人。。 **已核为库外同名者页面，不作为本人物的身份或师承证据。**
 - 已读取来源页 [网页](https://news.cornell.edu/stories/2024/05/john-silcox-emeritus-engineering-professor-dies-88)（2026-11-13T05:12:44.626Z）：Cornell Chronicle 第 21 行明确 John Silcox 是 1996 年 Cornell 博士 David Muller 的 doctoral adviser，并独立核应用与工程物理学院身份。（身份及关系仍待核）。
 - 已排除来源页 [网页](https://repository.lsu.edu/gradschool_disstheses/6074/)：已人工核实属于数据库外其他同名者：Paul David Muller，Louisiana State University 文学博士。LSU 馆藏原档列 Paul David Muller 1995 年博士论文为 Beowulf 文学研究，和 Cornell 学者 David Anthony Muller 的学位、全名。 **已核为库外同名者页面，不作为本人物的身份或师承证据。**
+- 已读取来源页 [网页](https://the-mas.org/awards/peter-duncumb-award/2016-david-muller/)（2026-11-19T16:36:17.968Z）：worked as a member of the technical staff at Bell Labs for six years before returning as faculty to Cornell（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.engineering.cornell.edu/faculty-directory/david-anthony-muller)（2026-11-04T09:10:11.565Z）：Skip to content Google Tag Manager†www.googletagmanager.com Image†www.facebook.com * McCormick Teaching Excellence Institute†mtei.engineering.cornell.edu（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

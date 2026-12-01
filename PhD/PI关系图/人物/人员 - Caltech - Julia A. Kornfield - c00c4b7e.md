@@ -24,8 +24,8 @@
 - 博士生：[[人员 - Stanford - Yan Xia - a5846a36|Yan Xia]]。[来源](https://thesis.caltech.edu/5818/)
 - 博士后研究者：[[人员 - MIT - Bradley D. Olsen - 9f39f275|Bradley D. Olsen]]。[MIT 研究生教育办公室访谈](https://oge.mit.edu/profiles/bradley-olsen/) 证据：Olsen 明确称 Kornfield 为博士后 advisor。关系类型可信度：高。
 - 博士导师：[[人员 - Stanford - Gerald Fuller - bcffe1c3|Gerald Fuller]]。[来源](https://www.rheology.org/sor1/Awards/Bingham/KornfieldJ.aspx) 证据：Fuller 署名撰写的学会获奖介绍称其为自己的博士生，并列 Stanford 博士；关系类型可信度：高。
-- 博士后研究师长：[[师承人物 - Hans W. Spiess|Hans W. Spiess]]。[来源](https://www.rheology.org/sor1/Awards/Bingham/KornfieldJ.aspx) 证据：Fuller 撰写的简介称其在 Max Planck 博士后与 Spiess 工作；阶段研究师长可信度：高，正式 advisor 称谓待核。
-- 核查边界：简介对博士后写作与 Spiess 工作，标为博士后研究师长，正式导师称谓待核。
+- 博士后导师：[[师承人物 - Hans W. Spiess|Hans W. Spiess]]。[来源](https://www.rheology.org/sor1/Awards/Bingham/KornfieldJ.aspx) 证据：Fuller 撰写的简介称其在 Max Planck 博士后与 Spiess 工作；本人履历明确列其为博士后 Advisor。 台湾大学化工系托管的 Julia Ann Kornfield 履历第 1 页在 1989 年 Max Planck 博士后条目下明确列 Advisor: Hans W. Spiess。 [原档 1](https://che.ntu.edu.tw/che/001/Upload/0/ckfile/946a5fcc-02c6-457c-a8b9-5ec71b546055.pdf)
+- 核查边界：本人履历明确列 Spiess 为博士后 Advisor。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）

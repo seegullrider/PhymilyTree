@@ -20,7 +20,7 @@
 
 ## 师承
 
-- 博士候选研究者：[[人员 - UC Santa Cruz - Shaowei Chen - 756bf589|Shaowei Chen]]。[检索索引线索](https://abruna.chem.cornell.edu/alumni/) 证据：Cornell 课题组校友名单搜索索引列 Shaowei Chen、1996、UC Santa Cruz；原名单本轮超时，角色待直接核查。；关系类型可信度：低。
+- 博士课题组成员：[[人员 - UC Santa Cruz - Shaowei Chen - 756bf589|Shaowei Chen]]。[检索索引线索](https://abruna.chem.cornell.edu/alumni/) 证据：Cornell 课题组校友名单搜索索引列 Shaowei Chen、1996、UC Santa Cruz；原名单本轮超时，角色待直接核查。；关系类型可信度：低。 Abruña 课题组站 Alumni 页的 Former Graduate Students 栏逐字列 Shaowei Chen | 1996 | University of California, Santa Cruz，年份与 Chen 的 Cornell 博士 1996、现单位 UC Santa Cruz 一致；PI 本人的前研究生名单，无 advisor 或 supervisor 称谓，也未区分硕士与博士，按博士课题组负责人记录，不升正式导师。 [原档 1](https://abruna.chem.cornell.edu/alumni/) · [原档 2](https://chen.chemistry.ucsc.edu/chen/)
 
 - 博士导师：[[师承人物 - Royce W. Murray|Royce W. Murray]]。[来源](https://www.nasonline.org/directory-entry/hector-d-abruna-wuw6jk/) 本人在 SEAC 对 UNC 研究生时期的署名回忆具名 Murray 为 advisor and mentor，DOE 核院校和年份。指导关系可信度高，学位签署栏待核。 [原档 1](https://seac.online/remembrance-wall/) · [原档 2](https://science.osti.gov/fermi/Award-Laureates/2020s/Hector-D-Abruna)
 - 博士研究师长：[[师承人物 - Thomas J. Meyer|Thomas J. Meyer]]。[来源](https://www.nasonline.org/directory-entry/hector-d-abruna-wuw6jk/)

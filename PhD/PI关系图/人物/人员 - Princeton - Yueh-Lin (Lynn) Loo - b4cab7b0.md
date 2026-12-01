@@ -22,8 +22,8 @@
 
 - 博士后受指导者：[[人员 - Penn State - Enrique Gomez - 929d1501|Enrique Gomez]]。[Loo 本人 CV](https://cbe.princeton.edu/sites/g/files/toruqf1386/files/people-cv/loo_cv.pdf) 证据：Post-doctoral associates advised 名单将 Enrique Gomez 列于 2008–2010 年，并注明 Penn State 化工教授；关系类型可信度：高。
 - 博士生：[[人员 - NYU - Stephanie Lee - bd15cb84|Stephanie Lee]]。[来源](https://cbe.princeton.edu/news/organic-semiconductors-inside-cover-advanced-materials) Loo 本人 CV 的 Graduate students advised 栏列 2007–2012 Stephanie Lee，并列 MIT 2007 学位和 Stevens 后续任职。Lee 本人实验室履历核对三个识别字段和 2012 Princeton 博士。 [Loo 本人 CV](https://cbe.princeton.edu/sites/g/files/toruqf1386/files/people-cv/loo_cv.pdf)
-- 博士课题组：[[人员 - Princeton - Richard A. Register - 22f4808c|Richard A. Register]]。[来源](https://rarpolymer.princeton.edu/research/completed-projects/crystallization-early)
-- 核查边界：博士阶段学校课题组名单明确项目，暂标博士课题组；[本人 CV](https://cbe.princeton.edu/sites/g/files/toruqf1386/files/people-cv/loo_cv.pdf)列 Bell Labs 2001–2002 博士后，未列导师。
+- 博士导师：[[人员 - Princeton - Richard A. Register - 22f4808c|Richard A. Register]]。[来源](https://rarpolymer.princeton.edu/research/completed-projects/crystallization-early) Princeton 校方问答中，Yueh-Lin Loo 回忆 Princeton 博士阶段时明确称 Rick Register 为 my adviser。 [原档 1](https://research.princeton.edu/news/womens-history-month-engineering-faculty-and-alumnae-reflections)
+- 核查边界：本人在 Princeton 问答中明确称 Register 为博士导师；[本人 CV](https://cbe.princeton.edu/sites/g/files/toruqf1386/files/people-cv/loo_cv.pdf)列 Bell Labs 2001–2002 博士后，未列导师。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）

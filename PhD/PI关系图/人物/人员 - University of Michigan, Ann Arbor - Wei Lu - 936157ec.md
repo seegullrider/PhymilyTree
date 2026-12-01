@@ -24,9 +24,9 @@
 ## 师承
 
 - 博士阶段课题组负责人：[[师承人物 - Alexander J. Rimberg|Alexander J. Rimberg]]。[Rimberg 组论文名单](https://sites.dartmouth.edu/rimberglab/theses/)此前列出 Wei Lu 2003 年 Rice 博士论文；[Rice 物理系学位目录](https://physics.rice.edu/sites/g/files/bxs3991/files/2020-07/PHYARecentTheses2019.pdf)第 23 页核对同名作者、年份与论文题目。博士正式导师字段待论文原文确认。
-- 博士后导师候选：[[师承人物 - Charles M. Lieber|Charles M. Lieber]]。[来源](https://arxiv.org/abs/cond-mat/0507273)
-- 复核原档：本人 CV 核 1996–2003 Rice 物理与天文博士阶段、2003–2005 Harvard 化学与化学生物学系博后。CV 任职栏列 Lurie Nanofabrication Facility 主任 2016–2019，服务栏列 2017–2019。两处均属历史任职，起始年有异。博士组属与博后候选沿用。 [原档 1](https://websites.umich.edu/~wluee/WeiLu_CV.pdf) · [原档 2](https://lsa.umich.edu/appliedphysics/people/faculty/wei-lu.html)
-- 核查边界：Rimberg 实验室论文名单列 Rice 2003 博士 Wei Lu，记博士阶段课题组负责人；2003–05 Harvard 博士后期间与 Lieber 合著，暂记候选，不以合著断定导师。
+- 博士后课题组负责人：[[师承人物 - Charles M. Lieber|Charles M. Lieber]]。[来源](https://arxiv.org/abs/cond-mat/0507273) Lieber Lab 的 Group Alumni 栏具名 Wei Lu，列其为 Michigan EECS 教授。Lu 的本人履历列 Rice 物理博士 1996–2003 及 Harvard 化学与化学生物学系博士后 2003–2005。姓名、任职及训练经历对应，按博士后课题组负责人记录，正式导师称谓待核。 [原档 1](https://cmlresearch.org/team/) · [原档 2](https://websites.umich.edu/~wluee/WeiLu_CV.pdf) · [原档 3](https://public.websites.umich.edu/~wluee/me.html)
+- 复核原档：本人 CV 核 1996–2003 Rice 物理与天文博士阶段、2003–2005 Harvard 化学与化学生物学系博后。CV 任职栏列 Lurie Nanofabrication Facility 主任 2016–2019，服务栏列 2017–2019。两处均属历史任职，起始年有异。博士组属沿用，博后阶段已按 Lieber 组校友名单升为课题组负责人。 [原档 1](https://websites.umich.edu/~wluee/WeiLu_CV.pdf) · [原档 2](https://lsa.umich.edu/appliedphysics/people/faculty/wei-lu.html)
+- 核查边界：Rimberg 实验室论文名单列 Rice 2003 博士 Wei Lu，记博士阶段课题组负责人；2003–05 Harvard 博士后阶段：Lieber 课题组校友名单（Group Alumni）列 Wei Lu，Lu 在 Harvard 只有博士后一个阶段（博士在 Rice），名单对应博士后阶段，按博士后课题组负责人记录；名单无 advisor 称谓，不以合著断定导师。 继续核查 Harvard 博士后任用档或本人自述是否明示正式导师。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）
@@ -38,9 +38,11 @@
   - [Wei Lu | Michigan Online](https://www.online.umich.edu/faculty/wei-lu-259/)：Crawled: last month; Wei Lu is a Professor at the Department of Mechanical Engineering, University of Michigan Ann Arbor. Image: Wei Lu（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 检索类型：博士及博士后；检索时间：2026-11-03T10:33:31.905Z
   - [David Salac, Ph.D.](https://engineering.buffalo.edu/content/dam/engineering/mechanical-aerospace/faculty-CVs/salac-david.pdf)：Published: 8.0 years ago; • NSF Research and Teaching Grant Postdoctoral Fellow University of Michigan, Ann Arbor, MI ... • Advisor: Dr. Wei Lu David Salac, Ph.D. Contact（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
+- 已读取来源页 [网页](https://cmlresearch.org/team/)（2026-11-19T04:21:02.175Z）：Group Alumni: Lu, Wei | Professor | University of Michigan-Ann Arbor Department of Electrical Engineering & Computer Science（身份及关系仍待核）。
 - 已读取来源页 [网页](https://engineering.buffalo.edu/content/dam/engineering/mechanical-aerospace/faculty-CVs/salac-david.pdf)（2026-11-03T10:37:23.955Z）：1. “Three-Dimensional Multicomponent Vesicles – Methods and Electrohydrodynamics”, IMA Workshop on Electrohydrodynamics and Electrodiffusion in Material Sciences and Biology, March 11-16, 2018. 14. （身份及关系仍待核）。
 - 已读取来源页 [网页](https://lsa.umich.edu/appliedphysics/people/faculty/wei-lu.html)（2026-11-12T05:02:26.608Z）：Sung Hyun Jo, Ting Chang, Idongesit Ebong, Bhavi Bhavitavya, Pinaki Mazumder and Wei Lu, "Nanoscale Memristor Device as Synapse in Neuromorphic Systems,"  Nano Lett., 10, 1297-1301 (2010). PDF†www-per（身份及关系仍待核）。
 - 已读取来源页 [网页](https://midas.umich.edu/directory/wei-lu-2/)（2026-11-03T10:37:12.659Z）：Wei Lu is the James R. Mellor Professor of Engineering, and Professor in the Electrical Engineering and Computer Science department at the University of Michigan – Ann Arbor. His research interest inc（身份及关系仍待核）。
+- 已读取来源页 [网页](https://public.websites.umich.edu/~wluee/me.html)（2026-11-19T04:21:02.177Z）：2003-2005, Postdoctoral Research Fellow, Chemistry and Chemical Biology, Harvard University, Cambridge, MA.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://websites.umich.edu/~wluee/WeiLu_CV.pdf)（2026-11-12T05:12:43.059Z）：L25: **Appointments** L26: 2005-present — Assistant Professor, Associate Professor, Professor, Electrical Engineering and Computer Science Department, the University of Michigan L27: 2016-2019 — Direc（身份及关系仍待核）。
 - 页面读取失败 [网页](https://www.me.engin.umich.edu/people/faculty/wei-lu/)：(403) Forbidden；需另找可访问的原始来源。
 - 页面读取失败 [网页](https://www.online.umich.edu/faculty/wei-lu-259/)：Cache miss；待重试。

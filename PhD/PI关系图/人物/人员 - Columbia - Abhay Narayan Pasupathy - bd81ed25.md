@@ -23,7 +23,7 @@
 ## 师承
 
 - 博士后阶段研究关联（反向线索，低可信候选）：[[人员 - Stony Brook - Raymond Blackwell - 9e3ebcbb|Raymond Blackwell]]。[Brookhaven 2023 年报道](https://www.bnl.gov/newsroom/news.php?a=221336)将两人列为同一研究项目成员；[学校简介](https://www.stonybrook.edu/physics/people/_profiles/blackwellr.html)确认 Blackwell 曾在 Brookhaven 做博士后。报道未说明两人之间有导师关系，须另查；2026 年[实验室页](https://anp-lab.physics.columbia.edu/)列其为现时实验合作者，不证明过去组属。
-- 博士后课题组成员：[[人员 - Florida State - He Zhao - 60df06af|He Zhao]]。[来源](https://www.physics.nus.edu.sg/colloquium-2024-may-he-zhao/)
+- 博士后研究者：[[人员 - Florida State - He Zhao - 60df06af|He Zhao]]。[来源](https://www.physics.nus.edu.sg/colloquium-2024-may-he-zhao/) 本人 CV 第 1 页将 Boston College 物理博士（2014–2020）与该校博士后（2020-10 至 2021-03）的 Advisor 均列 Ilija Zeljkovic，并将 Brookhaven 博士后（2021-04 至 2024-07）Advisor 列 Abhay Pasupathy。FSU 院系页核对其任职及研究方向。 [原档 1](https://quaphy.github.io/Zhaolab/Images/HZ_CV.pdf)
 - 博士后研究者：[[人员 - UIUC - Pinshane Huang - 1402b285|Pinshane Huang]]。[来源](https://www.senate.illinois.edu/2024-2025/20240916senate/EP25009_FINAL_20240916.pdf) [原始资料](https://www.senate.illinois.edu/2024-2025/20240916senate/EP25009_FINAL_20240916.pdf) 证据：Illinois 校务文件本人履历列 Columbia 2014–2015 博后 advisors Louis Brus、Abhay Pasupathy。关系类型可信度：高。
 - 博士生：[[人员 - University of Michigan, Ann Arbor - Liuyan Zhao - a45008b6|Liuyan Zhao]]。[来源](https://citeseerx.ist.psu.edu/document?doi=09275cc45eaf6df33aa66980ad27990f44a3fdb7&repid=rep1&type=pdf)
 - 博士生：[[人员 - UCLA - Christopher Gutiérrez - f4046c22|Christopher Gutiérrez]]。[来源](https://gutierrezartsci.wordpress.com/wp-content/uploads/2018/08/cgutierrez_cv1.pdf) 证据：本人 CV 将 2010–2015 Columbia 博士阶段写为 Doctoral advisor: Abhay N. Pasupathy。关系类型可信度：高。

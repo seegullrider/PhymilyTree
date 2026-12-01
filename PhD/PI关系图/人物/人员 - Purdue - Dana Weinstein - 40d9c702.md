@@ -18,7 +18,7 @@
 - 复核原档：发现 Cornell 论文馆藏标识 1813/14010，题为 The Resonant Body Transistor。Cornell 原卷网页仍在主机退避，保存原卷定位，随后经 CiteSeerX 入口取得全文缓存并核实致谢。 [原档 1](https://ecommons.cornell.edu/entities/publication/31c0b03f-7a8a-432c-a8b4-878e7090f750) · [原档 2](https://2020.ieee-ius.org/program/invited-speakers)
 - 复核原档：从 CiteSeerX 镜像索引读取 Cornell 博士论文原文缓存。题名页为 2009 年 8 月，致谢明确称 Sunil Bhave 为 research advisor，另列三位委员会成员。论文履历与 MIT 同期年报核 MIT EECS 助理教授。 [原档 1](https://ecommons.cornell.edu/bitstream/1813/14010/1/Weinstein%2C%20Dana.pdf) · [原档 2](https://citeseerx.ist.psu.edu/document?doi=4a033d6995b1199b0e40ce63de1a5ace3820a109&repid=rep1&type=pdf) · [原档 3](https://mtlsites.mit.edu/annual_reports/2010/dana-weinstein/)
 - 复核原档：Purdue 原院系本人页核 ECE 教授与射频微机电、机电谐振和换能器研究。博士后岗位仍按原时间线追查。 [原档 1](https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=124038)
-- 核查边界：Cornell eCommons 仍处于队列退避，论文原文缓存已核题名和本人对博士指导的具名称谓，Cornell 实时签署页留待复读；补核博士毕业至 MIT 入职的月份。 Cornell eCommons 退避到期后直读 1813/14010 的学位原卷致谢及签署，继续核毕业与 MIT 入职之间的月份。 继续核 2009 年博士授位至 MIT 入职的具体月份及是否有短期独立博士后。 继续核 2009 年 Cornell 授位至 MIT 教职的具体月份和是否有独立博士后任用。
+- 核查边界：MIT Microsystems Technology Laboratories 的活动册将 Cornell 应用物理博士和 MIT EECS 入职都列在 2009 年，2009 年同期系刊已列她为 MIT 电气工程助理教授。现有履历未列独立博士后任用，月份及短期任用仍待档案确认。 Cornell 论文致谢已有原文缓存，馆藏直连限流后再核论文签署页。 补核 Cornell 授位及 MIT 入职月份和可能的短期独立任用。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）
@@ -37,6 +37,7 @@
 - 页面读取失败 [网页](https://engineering.purdue.edu/ECE/menus/Research/People/ptProfile?group_id=2571&resource_id=124038)：Cache miss；待重试。
 - 已读取来源页 [网页](https://engineering.purdue.edu/hybridmems/wp-content/uploads/2025/07/Research-Position-Opportunity-CLOAK-postdoc.pdf)（2026-11-11T22:05:46.248Z）：原链接跳转到 Purdue ECE Dana Weinstein 官方院系页。第 146、150、169–174 行核其 ECE 教授及 RF MEMS、机电谐振器、无线通信、信号处理与传感换能方向。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://mitnano.mit.edu/events/oct-seminar-weinstein)（2026-11-11T14:08:04.510Z）：MIT.nano 2023 讲座核现职及先前 MIT 任用。（身份及关系仍待核）。
+- 已读取来源页 [网页](https://mtl30.mit.edu/pdf/program.pdf)（2026-11-19T13:26:28.248Z）：Dr. Weinstein joined the Department of Electrical Engineering and Computer Science at MIT in 2009.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://mtlsites.mit.edu/annual_reports/2010/dana-weinstein/)（2026-11-11T19:20:11.778Z）：MIT 2009–2010 原年报列 Weinstein 为 EECS 助理教授。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://mtlsites.mit.edu/micronotes/micronotes_09.111209.pdf)（2026-11-11T14:08:04.509Z）：MIT 2009 年秋刊确认同年任助理教授。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://news.cornell.edu/stories/2008/03/cornell-researchers-push-resonator-frequency-limit)（2026-11-11T14:08:04.509Z）：Cornell 同期档将 Weinstein 列为研究生，确认与 Bhave 同期开展该研究。（身份及关系仍待核）。

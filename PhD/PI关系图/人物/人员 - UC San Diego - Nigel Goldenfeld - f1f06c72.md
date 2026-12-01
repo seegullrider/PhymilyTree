@@ -21,6 +21,7 @@
 ## 师承
 
 - 博士导师：[[师承人物 - Samuel F. Edwards|Samuel F. Edwards]]。[来源](https://guava.physics.ucsd.edu/~nigel/Resume.html)
+- 博士后阶段研究师长：[[师承人物 - James S. Langer|James S. Langer]]。Langer 本人回忆称 Nigel Goldenfeld 在其赴 Santa Barbara 后作为早期博士后与其工作，并由 Sam Edwards 推荐；结合 Goldenfeld 本人履历所列 1982–1985 年 ITP 博后经历，记录为博士后阶段研究师长，正式导师职衔待核。 [原档 1](https://web.physics.ucsb.edu/~langer/181%20ARCMP%20Prefatory%20(2016)%20(2).pdf)
 - 核查边界：本人履历明确博士导师 Edwards；UCSB ITP 博士后阶段是否有正式导师待核。 [原始资料](https://guava.physics.ucsd.edu/~nigel/Resume.html)。本人 UCSD 履历列物理与 MAE、Bioengineering 和 HDSI 关联。 本人履历明确博士导师 Sam Edwards 与 1982–1985 ITP 博后，继续追个人指导。
 
 <!-- PI-AUTO-SEARCH:START -->

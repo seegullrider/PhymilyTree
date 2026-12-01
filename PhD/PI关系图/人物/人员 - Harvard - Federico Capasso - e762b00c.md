@@ -19,6 +19,7 @@
 - 研究方向：[[已核实方向 - 光子学与光学|光子学与光学]] · [[已核实方向 - 半导体与电子器件|半导体与电子器件]]。
 - Harvard 应用物理教授，研究量子级联激光、超表面与纳米光学。 [来源](https://capasso.seas.harvard.edu/federico-capasso)
 
+- Alexander Yutong Zhu 的 2020 年 Harvard 博士论文题页明确列 Federico Capasso 为 thesis advisor。此处留存为已核指导记录，Zhu 暂无本库校属人物页。 [原档 1](https://capasso.seas.harvard.edu/federico-capasso) · [原档 2](https://bpb-us-e1.wpmucdn.com/blogs.rice.edu/dist/8/3316/files/2014/05/107.-JLT_Troccoli_3534.pdf) · [原档 3](https://dash.harvard.edu/bitstream/handle/1/37365808/ZHU-DISSERTATION-2020.pdf?isAllowed=y&sequence=1)
 ## 师承
 
 - 博士后课题组成员：[[人员 - Wisconsin–Madison - Mikhail Kats - 3f5e6fb9|Mikhail Kats]]。AIP 同期原报道明确 Kats 为在 Federico Capasso 实验室工作的 Harvard 博士后，UCSD 2014 年 1 月讲座已列为 Harvard 博后。Wisconsin 与 Capasso 组档列 2014 博士，UCSD 讲座记 2013，保留两种年份。组属已核，个人正式博后导师职衔待核。 [AIP 2014 原报道](https://publishing.aip.org/publications/latest-content/taking-thin-films-to-the-extreme/) · [UCSD 同期讲座](https://cne.ucsd.edu/seminars/seminar-mikhail-kats) · [Capasso 组档](https://capasso.seas.harvard.edu/alumni) · [Wisconsin 任职档](https://energy.wisc.edu/about/energy-experts/mikhail-kats)
@@ -36,7 +37,7 @@
 - 博士后研究者：[[人员 - Harvard - Marko Lončar - a4c6b783|Marko Lončar]]。[来源](https://nano-optics.seas.harvard.edu/files/nano-optics/files/loncar_CV_long_120319.pdf)
 - 学位论文指导：[[师承人物 - Francesco De Martini|Francesco De Martini]]。[来源](https://www.balzan.org/wp-content/uploads/2018/12/ABL9-Capasso-Download.pdf) [Harvard SEAS 访谈](https://seas.harvard.edu/news/federico-capasso-terahertz-pioneer)明确写其在罗马跟随 De Martini 做学位论文。
 - 学位称谓：Harvard SEAS 访谈明确 De Martini 指导其罗马大学学位论文。本人 CV 写 1973 Doctor of Physics；Balzan 讲稿使用 PhD，但 1980 年法令第 68 条才设立 Dottorato di Ricerca。保留具名学位论文指导及不同措辞，待 Sapienza 原件确认意大利文资格名称。 [1980 年法令第 68 条](https://www.dmf.unisalento.it/vecchio_dottorato/Normative/382.html) · [意大利教育部旧制说明](https://miur.mur.gov.it/studiare-in-italia/study/old-degrees.html)
-- 博士后阶段：本人 CV 分列 Fondazione Bordoni 1973–1974 Postdoctoral Fellow、1974–1976 Research Physicist、1976–1977 Bell Labs Visiting Scientist；Bordoni 博后指导者未具名。 [本人 CV](https://capasso.seas.harvard.edu/sites/g/files/omnuum6306/files/capasso/files/fcbio2021.pdf)
+- 博士后阶段：Harvard 课题组本人履历列 Bordoni 1973–1974 Postdoctoral Fellow、1974–1976 Research Physicist，以及 Bell Labs 1976–1977 Visiting Scientist。本人署名的 2008 年 IEEE 论文作者简介把 1976 年底到 Bell Labs 的初段称为 Postdoctorate。保留两种职称表述，Bordoni 和 Bell Labs 的指导者均待核。 [本人 CV](https://capasso.seas.harvard.edu/sites/g/files/omnuum6306/files/capasso/files/fcbio2021.pdf)
 
 ## 2026-11-05 再核查
 
@@ -54,9 +55,10 @@
   - [Federico Capasso | Capasso Group](https://capasso.seas.harvard.edu/federico-capasso)：Crawled: last week; # Federico Capasso ... Harvard University ... Email: capasso@seas.harvard.edu ... Postdoctoral Fellow, ... Vinton Hayes Senior Research Fellow in Electrical Engineering ... The seminal paper (Science 334 333 (2011), over（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
   - [Flat Optics With Metasurfaces and](https://dash.harvard.edu/bitstream/handle/1/37365808/ZHU-DISSERTATION-2020.pdf?isAllowed=y&sequence=1)：Published: last year; One stood out, however: the group of Professor Federico Capasso at Harvard. ... I count myself incredibly lucky to have met Federico and have him as my mentor. ... passion for science, education, and above all, sheer p（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
   - [Federico Capasso](https://capasso.seas.harvard.edu/sites/g/files/omnuum6306/files/capasso/files/fcbio2021.pdf)：Published: 6 months ago; Federico Capasso ... capasso@seas.harvard.edu ... Postdoctoral Fellow ... Paulson, School of Engineering and Applied Sciences, Harvard University, Federico Capasso ADDRESS: John A. Paulson School of Engineering and （姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
+- 已读取来源页 [网页](https://bpb-us-e1.wpmucdn.com/blogs.rice.edu/dist/8/3316/files/2014/05/107.-JLT_Troccoli_3534.pdf)（2026-11-19T14:34:12.444Z）：first as a Postdoctorate and then as a Member of Technical Staff（身份及关系仍待核）。
 - 已读取来源页 [网页](https://capasso.seas.harvard.edu/federico-capasso)（2026-11-10T04:44:23.336Z）：本人组 CV 分列 1973 Rome La Sapienza Doctor of Physics、1973–1974 Rome Fondazione Bordoni 博后。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://capasso.seas.harvard.edu/sites/g/files/omnuum6306/files/capasso/files/fcbio2021.pdf)（2026-11-10T04:49:21.232Z）：Capasso CV 分列 Bordoni 1973–1974 博士后与 1974–1976 Research Physicist；后为 Bell Labs Visiting Scientist。（身份及关系仍待核）。
-- 页面读取失败 [网页](https://dash.harvard.edu/bitstream/handle/1/37365808/ZHU-DISSERTATION-2020.pdf?isAllowed=y&sequence=1)：(429) Too Many Requests；待重试。
+- 已读取来源页 [网页](https://dash.harvard.edu/bitstream/handle/1/37365808/ZHU-DISSERTATION-2020.pdf?isAllowed=y&sequence=1)（2026-11-19T14:34:12.445Z）：Thesis advisor: Professor Federico Capasso — Alexander Yutong Zhu.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://miur.mur.gov.it/studiare-in-italia/study/old-degrees.html)（2026-11-10T04:49:21.231Z）：意大利教育部说明旧制 Laurea 的 Dottore/Dottoressa 与第三周期 Dottore di Ricerca 不同。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://news.harvard.edu/gazette/story/newsplus/lund-university-to-appoint-applied-physicist-federico-capasso-as-honorary-doctor/)（2026-11-10T04:44:23.337Z）：Harvard Gazette 区分 Lund 2011 荣誉博士及 Capasso 在 Harvard 的应用物理、EE 任职。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://seas.harvard.edu/news/federico-capasso-terahertz-pioneer)（2026-11-10T04:49:21.230Z）：SEAS 访谈写 Capasso 1969 年入学，论文研究在 Francesco De Martini 指导下开展；1974 起为 Bordoni 正式研究物理学家。（身份及关系仍待核）。

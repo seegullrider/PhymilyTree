@@ -20,11 +20,11 @@
 
 ## 师承
 
-- 博士后候选关系：[[师承人物 - Royce W. Murray|Royce W. Murray]]。[检索索引线索](https://academictree-staging.thetransmitter.org/chemistry/peopleinfo.php?pid=15303) 证据：第三方师承页面搜索索引列 Shaowei Chen 为 1996–1998 UNC 博士后；原页本轮超时，身份与关系均待原始材料确认。；关系类型可信度：低。
+- 博士后课题组负责人：[[师承人物 - Royce W. Murray|Royce W. Murray]]。[检索索引线索](https://academictree-staging.thetransmitter.org/chemistry/peopleinfo.php?pid=15303) 证据：第三方师承页面搜索索引列 Shaowei Chen 为 1996–1998 UNC 博士后；原页本轮超时，身份与关系均待原始材料确认。；关系类型可信度：低。 Penn State 化学系 ISMPC 2024 新闻稿引 Chen 自述 My first day in [Murray's] group 与 My two years in University of North Carolina, Chapel Hill working with him were incredibly impactful；UCSC 简介写 Cornell PhD 1996 后在 UNC 博士后、1998 年入 Southern Illinois，阶段与 AFT 的 UNC 1996–1998 相符。自述的转引，无 advisor 或 supervisor 字样，按博士后课题组负责人记录，不升正式导师。 [原档 1](https://science.psu.edu/news/ismpc-2024) · [原档 2](https://chen.chemistry.ucsc.edu/chen/)
 
-- 博士候选关系：[[人员 - Cornell - Héctor D. Abruña - 5c9174ed|Héctor D. Abruña]]。[检索索引线索](https://abruna.chem.cornell.edu/alumni/) 证据：Cornell 课题组校友名单搜索索引列 Shaowei Chen、1996、UC Santa Cruz；原名单本轮超时，角色待直接核查。；关系类型可信度：低。
+- 博士课题组负责人：[[人员 - Cornell - Héctor D. Abruña - 5c9174ed|Héctor D. Abruña]]。[检索索引线索](https://abruna.chem.cornell.edu/alumni/) 证据：Cornell 课题组校友名单搜索索引列 Shaowei Chen、1996、UC Santa Cruz；原名单本轮超时，角色待直接核查。；关系类型可信度：低。 Abruña 课题组站 Alumni 页的 Former Graduate Students 栏逐字列 Shaowei Chen | 1996 | University of California, Santa Cruz，年份与 Chen 的 Cornell 博士 1996、现单位 UC Santa Cruz 一致；PI 本人的前研究生名单，无 advisor 或 supervisor 称谓，也未区分硕士与博士，按博士课题组负责人记录，不升正式导师。 [原档 1](https://abruna.chem.cornell.edu/alumni/) · [原档 2](https://chen.chemistry.ucsc.edu/chen/)
 
-- 核查边界：学校目录确认 Cornell 1996 年博士。Abruña 课题组校友名单搜索线索列 Shaowei Chen 及 1996，但原网页本次超时，Héctor D. Abruña 作为博士阶段组负责人的关系仍待直接读取原文。https://abruna.chem.cornell.edu/alumni/；博士后导师未核。
+- 核查边界：学校目录确认 Cornell 1996 年博士。Abruña 课题组 Alumni 页已于 2026-11-18 读通，Former Graduate Students 栏列 Shaowei Chen（1996），Héctor D. Abruña 按博士课题组负责人记录。https://abruna.chem.cornell.edu/alumni/；博士后阶段据 Penn State 2024 年 Murray 追思新闻稿中 Chen 自述 My first day in [Murray's] group 与 UNC 两年 working with him，Royce W. Murray 按博士后课题组负责人记录，正式导师称谓未见。 Chen 本人 CV、Cornell 1996 学位论文题页与致谢可再升博士导师称谓（非必需）；Murray 组校友名录或 Chen CV 写明博后宿主与年份。
 
 
 <!-- PI-AUTO-SEARCH:START -->
@@ -39,11 +39,12 @@
   - [IMS Affiliated Faculty – Institute of Marine Sciences](https://marinesciences.ucsc.edu/affiliated-faculty/)：Published: last year; Crawled: 4 months ago; * Faculty Areas of Expertise ... ### Shaowei Chen ... * Chen Research Group * mhcarr@ucsc.edu * Website * Carr lab（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 检索类型：博士及博士后；检索时间：2026-11-03T05:27:24.284Z
   - [UC Santa CruzUC Santa Cruz Electronic Theses and DissertationsTitle](https://escholarship.org/content/qt6d68h6vp/qt6d68h6vp.pdf)：Published: 7 months ago; ACKNOWLEDGEMENTSI would like to first express my appreciation to my advisor, Professor Shaowei ... Without him, I would not be able to join this lab, complete this thesis and finally obtain my PhD degree. Professor （姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
-- 页面读取失败 [网页](https://abruna.chem.cornell.edu/alumni/)：(400) Timeout fetching；待重试。
+- 已读取来源页 [网页](https://abruna.chem.cornell.edu/alumni/)（2026-11-19T03:22:26.859Z）：The Abruña Group — Alumni — Former Graduate Students 15 | Shaowei Chen | 1996 | University of California, Santa Cruz（身份及关系仍待核）。
 - 已读取来源页 [网页](https://campusdirectory.ucsc.edu/cd_detail?uid=shaowei)（2026-11-03T05:28:57.293Z）：Synthesis, characterization, and manipulation of novel functional nanomaterials (metals and semiconductors); their long-range ordered assemblies and related nanoscale electron transfer; applications i（身份及关系仍待核）。
 - 页面读取失败 [网页](https://chen.chemistry.ucsc.edu/alumni/)：(502) Bad Gateway；待重试。
 - 页面读取失败 [网页](https://chen.chemistry.ucsc.edu/articles/)：(502) Bad Gateway；待重试。
 - 页面读取失败 [网页](https://chen.chemistry.ucsc.edu/author/shaowei/)：(502) Bad Gateway；待重试。
 - 页面读取失败 [网页](https://escholarship.org/content/qt6d68h6vp/qt6d68h6vp.pdf)：；待重试。
 - 页面读取失败 [网页](https://ims.ucsc.edu/people/affiliated-faculty.php)：(502) Bad Gateway；待重试。
+- 已读取来源页 [网页](https://science.psu.edu/news/ismpc-2024)（2026-11-19T03:22:26.861Z）：Penn State Eberly College of Science, 3 October 2024 — Honoring electrochemistry pioneer Royce Murray. UCSC professor Shaowei Chen: “My first day in [Murray’s] group was a hot, humid summer day in Aug（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

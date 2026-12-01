@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 自旋电子学|自旋电子学]] · [[已核实方向 - 磁性材料|磁性材料]] · [[已核实方向 - 量子器件|量子器件]]。
 - NUS 电气工程教授，研究自旋电子学、磁性材料与量子器件。 [来源](https://www.yang-group.com/yang-hyunsoo)
 
+- NUS ECE 本人旧履历核对 UC Riverside 博士后为 2007 年 4–7 月，明确在 Robert Haddon 组。 [原档 1](https://www.ece.nus.edu.sg/stfpage/eleyang/peop_pi.html)
 ## 师承
 
 - 博士导师：[[师承人物 - Stuart Parkin|Stuart Parkin]]。[来源](https://www.yang-group.com/yang-hyunsoo)
@@ -38,4 +39,5 @@
 - 页面读取失败 [网页](https://graphene.nus.edu.sg/blog/peoples/hyunsoo-yang/)：(502) Bad Gateway；待重试。
 - 已读取来源页 [网页](https://nusgrtii.cn/en/news/205)（2026-11-04T08:48:09.014Z）：As a doctoral supervisor at NUS GRTII, Professor Yang Hyunsoo mentors GRTII’s PhD scholarship recipients in frontier research areas such as novel electronic devices and wireless communication technolo（身份及关系仍待核）。
 - 已读取来源页 [网页](https://nusgs.nus.edu.sg/thesis-advisors/eleyang)（2026-11-04T08:48:09.014Z）：Hyunsoo Yang is a Professor in the Department of Electrical and Computer Engineering at the National University of Singapore (NUS), working on various magnetic materials and devices for spintronics ap（身份及关系仍待核）。
+- 已读取来源页 [网页](https://www.ece.nus.edu.sg/stfpage/eleyang/peop_pi.html)（2026-11-19T16:35:52.279Z）：Hyunsoo Yang, NUS ECE. “4/2007 - 7/2007 | Postdoctoral Scholar in the University of California, Riverside (Robert Haddon's group)”.（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

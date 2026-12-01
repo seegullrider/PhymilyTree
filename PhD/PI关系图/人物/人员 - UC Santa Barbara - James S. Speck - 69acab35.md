@@ -24,7 +24,7 @@
 
 - 博士后课题组成员：[[人员 - UC Santa Barbara - Elaheh Ahmadi - 8a149b22|Elaheh Ahmadi]]。[来源](https://engineering.ucsb.edu/news/elaheh-ahmadi-brings-mid-career-experience-ece-faculty) 证据：UCSB 称其博士后在 Mishra 和 Speck 的实验室工作；未直接给出正式导师头衔。；关系类型可信度：高。
 - 博士后课题组成员：[[人员 - UCLA - Elaheh Ahmadi - 39bcf5c6|Elaheh Ahmadi]]。[来源](https://engineering.ucsb.edu/news/elaheh-ahmadi-brings-mid-career-experience-ece-faculty)
-- 博士导师：[[师承人物 - Mildred Dresselhaus|Mildred Dresselhaus]]。[来源](https://mrlweb.mrl.ucsb.edu/sites/default/files/mrl_docs/2015-UCSB-MRSEC-AnnualReport-BOOKLET.pdf) 证据：UCSB 材料研究实验室 2015 年报在其简历列 Sc.D. Advisor: Mildred Dresselhaus；John VanderSande 是该报告所列硕士导师。；关系类型可信度：高。
+- 博士导师：[[师承人物 - Mildred Dresselhaus|Mildred Dresselhaus]]。[来源](https://mrlweb.mrl.ucsb.edu/sites/default/files/mrl_docs/2015-UCSB-MRSEC-AnnualReport-BOOKLET.pdf) 证据：UCSB 材料研究实验室 2015 年报在其简历列 Sc.D. Advisor: Mildred Dresselhaus；John VanderSande 是该报告所列硕士导师。；关系类型可信度：高。 MIT 机构库的 1989 年 Sc.D. 论文 Structural correlations in graphite and its layer compounds 具名作者 James Stephen Speck，并在 dc.contributor.advisor 栏列 Mildred S. Dresselhaus。 [原档 1](https://dspace.mit.edu/server/api/pid/find?id=1721.1/103190)
 - 博士后导师：[[人员 - Rice - Edwin “Ned” Thomas — 荣休 - 00a45f15|Edwin “Ned” Thomas — 荣休]]。[来源](https://mrlweb.mrl.ucsb.edu/sites/default/files/mrl_docs/2015-UCSB-MRSEC-AnnualReport-BOOKLET.pdf) 证据：UCSB 材料研究实验室 2015 年报列 Post-doctoral Advisor: Edwin L. Thomas (MIT)。；关系类型可信度：高。
 - 核查边界：硕士与博士导师分列，未把硕士导师记为博士导师。
 
@@ -44,6 +44,7 @@
   - [Directory | Materials - UC Santa Barbara](https://materials.ucsb.edu/people/directory)：Crawled: today; Distinguished Professor, Chemistry | 3008 Materials Research Lab | (805) 893-6129 ... James S. ... AJ Johnson | Graduate Program Advisor | 1355D Engineering II | (805) 893-4601 ... Steven George | Graduate Student, Billinge （摘要未见完整姓名，须核对；关系未判定，可信度未评估）
   - [Faculty | Solid State Lighting & Energy Electronics Center](https://ssleec.ucsb.edu/people/faculty)：（摘要未见完整姓名，须核对；关系未判定，可信度未评估）
 - 页面读取失败 [网页](https://dspace.mit.edu/entities/publication/0cd295fd-eecb-4376-ace9-98834d99503a)：(405) Method Not Allowed；待重试。
+- 已读取来源页 [网页](https://dspace.mit.edu/server/api/pid/find?id=1721.1/103190)（2026-11-20T00:47:34.611Z）：dc.contributor.advisor: Mildred S. Dresselhaus.（身份及关系仍待核）。
 - 页面读取失败 [网页](https://escholarship.org/uc/item/44q908wb)：；待重试。
 - 已读取来源页 [网页](https://materials.ucsb.edu/people/directory)（2026-11-03T05:12:51.166Z）：G. Robert Odette  | Professor Emeritus, Chemical Engineering, Mechanical Engineering, and Materials  | 2343 Engineering II  | odette@engineering.ucsb.edu ( odette@engineering.ucsb.edu) Larry A. Coldre（身份及关系仍待核）。
 - 已读取来源页 [网页](https://ssleec.ucsb.edu/people/faculty)（2026-11-03T05:12:51.168Z）：Dr. Gordon focuses research on synthesis and characterization of nanoscale materials as well as the development of scanning probe microscopy (SPM) methods for optical, electrical, and mechanical inter（身份及关系仍待核）。

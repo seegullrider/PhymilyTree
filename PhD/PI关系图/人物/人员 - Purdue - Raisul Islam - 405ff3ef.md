@@ -21,8 +21,8 @@
 ## 师承
 
 - 博士导师：[[人员 - Stanford - Krishna Saraswat - eb9dc115|Krishna Saraswat]]。[来源](https://explorecourses.stanford.edu/instructor/raisul) 证据：Stanford 本人简介明确称 2017 年博士在 Krishna Saraswat supervision 下完成。；关系类型可信度：高。
-- 博士后课题组负责人：[[人员 - Stanford - H.-S. Philip Wong - 27b18064|H.-S. Philip Wong]]。[来源](https://nano.stanford.edu/people) 证据：Wong 课题组列其为 2017–2019 年博士后；本人 Stanford 简介也称博士后与 Wong 工作。；关系类型可信度：高。
-- 核查边界：本人简介与课题组名单支持博士后课题组归属，正式指导头衔待读取本人 CV。ECE courtesy 任职有待 Purdue 工程站点退避结束后再核。
+- 博士后导师：[[人员 - Stanford - H.-S. Philip Wong - 27b18064|H.-S. Philip Wong]]。[来源](https://nano.stanford.edu/people) 证据：Wong 课题组列其为 2017–2019 年博士后；本人 Stanford 简介也称博士后与 Wong 工作。；关系类型可信度：高。 Purdue 托管的本人 CV 第 2 页在 Stanford 2017 年 10 月至 2019 年 8 月博士后职位下明确列 Advisor – Prof. H.-S. Philip Wong。 [原档 1](https://engineering.purdue.edu/RISE-Lab/people/Raisul_Islam_CV_12172025.pdf)
+- 核查边界：本人 CV 明确列 Wong 为博士后 Advisor，并在页眉列 Purdue ECE courtesy 任职；该兼任的起始日期待核。
 
 
 <!-- PI-AUTO-SEARCH:START -->

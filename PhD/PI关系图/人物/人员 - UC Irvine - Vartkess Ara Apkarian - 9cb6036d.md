@@ -13,6 +13,7 @@
 - 院系／机构：[[已核实单位 - UC Irvine - Chemistry|Chemistry]]。
 - 研究方向：[[已核实方向 - 凝聚相量子动力学|凝聚相量子动力学]] · [[已核实方向 - 超快光谱|超快光谱]] · [[已核实方向 - 扫描探针|扫描探针]]。UCI 教师资料介绍凝聚介质光物理、多体动力学和超快光谱；荣休情况见上。[UCI 教师资料](https://faculty.uci.edu/profile/?facultyId=7203)
 
+- Houston 课题组原成员页在 Former Postdoctoral and Senior Associates 下列 Ara Apkarian，并标明其 UCI 化学系身份；结合本人已存履历中 Cornell 博后期间与 Houston 工作的叙述，补充组属证据。正式导师职衔待核。 [原档 1](https://houston.chem.cornell.edu/FormerGroup.htm)
 ## 师承
 
 - 博士导师：[[师承人物 - Eric Weitz|Eric Weitz]]。[Apkarian 本人论文的作者简介](https://www.chem.uci.edu/~aapkaria/manuscripts/91.pdf#page=2)称 1980 年 Northwestern 化学博士在 E. Weitz supervision 下完成；[同期 Northwestern 论文](https://www.chem.uci.edu/~aapkaria/manuscripts/6.pdf)将同领域的 E. Weitz 写作 Eric Weitz，据姓名、机构和研究主题对应其全名。正式师承以作者简介为证据；关系类型可信度：高。

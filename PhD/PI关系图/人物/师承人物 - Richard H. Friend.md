@@ -13,3 +13,4 @@
 - 博士后阶段受指导者：[[人员 - Georgia Tech - Carlos Silva Acuña - 7101d823|Carlos Silva Acuña]]。[本人主页](https://silvascience.org/chair/)称其 Cambridge 博后 under the mentorship of Friend；正式 advisor 职衔待核。
 [建立节点的来源](https://silvascience.org/chair/)。
 - 博士阶段研究者候选（待核）：[[人员 - NUS - Lay-Lay Chua - b3844250|Lay-Lay Chua]]。Georgia Tech 讲者履历列 Lay-Lay Chua 2007 年 Cambridge 物理博士。2005 年 Nature 原刊书目列其 Cavendish Laboratory 单位，与 Richard H. Friend 和 Henning Sirringhaus 共同研究有机半导体场效应。同期履历也列 Research Associate，现仅有同期合作证据，记为低可信博士导师候选。 [原档 1](https://icot2020.me.gatech.edu/lay-lay-chua/) · [原档 2](https://pubmed.ncbi.nlm.nih.gov/15758994/)
+- 博士生：[[人员 - NUS - Peter Ho - c6b634b6|Peter Ho]]。华南理工大学 2019 年讲座简介明确称 Peter Ho 在 Cambridge 攻读物理博士时由 Richard Friend 指导；NUS 任职、研究领域与履历相符。该简介写 2001 年博士，既有 NUS 记录写 2000 年，年份差异待核。 [原档 1](https://www2.scut.edu.cn/materials_en/_t223/2021/0511/c23289a429112/page.htm)

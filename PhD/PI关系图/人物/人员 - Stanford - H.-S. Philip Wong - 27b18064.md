@@ -21,7 +21,7 @@
 
 ## 师承
 
-- 博士后课题组成员：[[人员 - Purdue - Raisul Islam - 405ff3ef|Raisul Islam]]。[来源](https://nano.stanford.edu/people) 证据：Wong 课题组列其为 2017–2019 年博士后；本人 Stanford 简介也称博士后与 Wong 工作。；关系类型可信度：高。
+- 博士后研究者：[[人员 - Purdue - Raisul Islam - 405ff3ef|Raisul Islam]]。[来源](https://nano.stanford.edu/people) 证据：Wong 课题组列其为 2017–2019 年博士后；本人 Stanford 简介也称博士后与 Wong 工作。；关系类型可信度：高。 Purdue 托管的本人 CV 第 2 页在 Stanford 2017 年 10 月至 2019 年 8 月博士后职位下明确列 Advisor – Prof. H.-S. Philip Wong。 [原档 1](https://engineering.purdue.edu/RISE-Lab/people/Raisul_Islam_CV_12172025.pdf)
 - 博士生：[[人员 - Georgia Tech - Shimeng Yu - 8947d7ae|Shimeng Yu]]。[本人履历](https://www.linkedin.com/in/shimeng-yu-60843648)列 advisor；[Stanford 组页](https://nano.stanford.edu/people)独立列其 2013 年论文及博士组属。
 - 博士后课题组成员：[[人员 - UC San Diego - Duygu Kuzum - 5a424ff5|Duygu Kuzum]]。[来源](https://nano.stanford.edu/people)
 - 博士生：[[人员 - UC San Diego - Duygu Kuzum - 5a424ff5|Duygu Kuzum]]。[来源](https://saraswatgroup.stanford.edu/Thesis/Duygu%20Kuzum%20Thesis.pdf)

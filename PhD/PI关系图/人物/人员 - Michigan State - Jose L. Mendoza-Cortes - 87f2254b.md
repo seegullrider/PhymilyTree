@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 凝聚态理论|凝聚态理论]] · [[已核实方向 - 计算材料|计算材料]] · [[已核实方向 - 机器学习|机器学习]] · [[已核实方向 - 二维材料|二维材料]]。
 - Michigan State 教授，结合理论物理和机器学习设计量子与能源材料。 [来源](https://innovationcenter.msu.edu/renaissance-scientists-in-the-mendoza-lab-tackle-climate-change/)
 
+- Head-Gordon 组官方校友页具名 Mendoza-Cortes，与本人履历所记 2014 年 Berkeley 博后相符。 [原档 1](https://mhggroupberkeley.com/alumni/) · [原档 2](https://sites.google.com/view/mendozalab/bio)
 ## 师承
 
 - 博士导师：[[人员 - Caltech - William A. Goddard III - ea39607c|William A. Goddard III]]。[来源](https://thesis.caltech.edu/7091/)
@@ -35,8 +36,10 @@
   - [Exquisite control of electronic and spintronic properties on highly porous Covalent Organic Frameworks (COFs): transition metal intercalation in bilayers](https://www.egr.msu.edu/~jmendoza/articles/2023_COFintercalated_physicaScripta.pdf)：Published: 2.6 years ago; and Jose L Mendoza Cortes Michigan State University, Department of Chemical Engineering and Materials Science, East Lansing, MI 48824, United States of America Phys. Scr. 98 (2023) 105926 https://doi.org/10.1088/14（摘要未见完整姓名，须核对；关系未判定，可信度未评估）
 - 检索类型：博士及博士后；检索时间：2026-11-03T02:00:24.663Z
   - [Jose L. Mendoza-Cortes - Michigan State University](https://www.egr.msu.edu/~jmendoza/bio.html)：Crawled: 2 months ago; Image: Jose L. ... Our family branch is connected to Spanish Conquistador Hernan Cortes and the first Viceroy of New Spain Antonio de Mendoza ... His research advisor was William Goddard III and his dissertation title（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
+- 已读取来源页 [网页](https://mhggroupberkeley.com/alumni/)（2026-11-19T16:35:52.280Z）：Martin Head-Gordon Group alumni: Dr. Jose Mendoza-Cortes, Professor, Michigan State University.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://michiganstate.academia.edu/JoseMendozacortes)（2026-11-03T05:12:09.660Z）：Low-temperature Synthesis of Heterostructures of Transition Metal Dichalcogenide Alloys (W<sub><i>x</i></sub>Mo<sub>1–<i>x</i></sub>S<sub>2</sub>) and Graphene with Superior Catalytic Performance for （身份及关系仍待核）。
 - 已读取来源页 [网页](https://pubmed.ncbi.nlm.nih.gov/40601303/)（2026-11-03T05:13:19.762Z）：Overall view of the effects of using energies, forces, and Hessian information in the MLIP’s prediction accuracy of the energetics of molecules outside of the training data set. The two-dimensional Po（身份及关系仍待核）。
+- 已读取来源页 [网页](https://sites.google.com/view/mendozalab/bio)（2026-11-19T16:35:52.281Z）：Mendoza Lab, Bio, Scientific pedigree: “J.L. Mendoza-Cortes did his PDF in 2014 with Martin Head-Gordon at Berkeley in USA.”（身份及关系仍待核）。
 - 页面读取失败 [网页](https://www.academia.edu/179939988/Design_of_Molecules_and_Materials_for_Applications_in_Clean_Energy_Catalysis_and_Molecular_Machines_Through_Quantum_Mechanics_Molecular_Dynamics_and_Monte_Carlo_Simulations)：Cache miss；待重试。
 - 页面读取失败 [网页](https://www.academia.edu/179940023/Design_of_molecules_and_materials_for_applications_in_clean_energy_catalysis_and_molecular_machines_through_quantum_mechanics_molecular_dynamics_and_Monte_Carlo_simulations)：Cache miss；待重试。
 - 已读取来源页 [网页](https://www.egr.msu.edu/~jmendoza/bio.html)（2026-11-03T05:15:18.954Z）：Image: Front and back of the AAAS Newcomb Cleveland Prize medal, engraved 'Awarded to Jose L. Mendoza-Cortes for an outstanding contribution to Science'.The AAAS Newcomb Cleveland Prize medal (2007), （身份及关系仍待核）。

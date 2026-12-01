@@ -23,8 +23,8 @@
 - 德国 Diplom／硕士阶段导师：[[师承人物 - Helmut Ringsdorf|Helmut Ringsdorf]]。RSC 访谈简介称其 Mainz 的 M.S.（Diplom）受 Ringsdorf 指导；Weck 本人亦称 Ringsdorf 为其 diploma thesis advisor。此关系与 Caltech 博士阶段分开。[RSC 原访谈](https://blogs.rsc.org/py/2011/08/26/polymer-chemistry-author-of-the-week-marcus-weck/)
 - 博士后研究者：[[人员 - Penn State - Elizabeth Elacqua - 212ca6bf|Elizabeth Elacqua]]。[来源](https://bethelacqua.wixsite.com/the-psu-organic/beth-elacqua-1)
 - 博士导师：[[师承人物 - Robert H. Grubbs|Robert H. Grubbs]]。[RSC 本人访谈与简介](https://blogs.rsc.org/py/2011/08/26/polymer-chemistry-author-of-the-week-marcus-weck/)明确称博士研究 under the direction of Grubbs；关系类型可信度：高。[旧来源](https://citeseerx.ist.psu.edu/document?doi=4079224c896c3289fb2f6242ea85bc68ba3707c0&repid=rep1&type=pdf)
-- 博士后课题组负责人：[[师承人物 - George M. Whitesides|George M. Whitesides]]。[RSC 本人访谈与简介](https://blogs.rsc.org/py/2011/08/26/polymer-chemistry-author-of-the-week-marcus-weck/)称其以博后身份加入 Whitesides 课题组；关系类型可信度：高。[旧来源](https://citeseerx.ist.psu.edu/document?doi=4079224c896c3289fb2f6242ea85bc68ba3707c0&repid=rep1&type=pdf)
-- 核查边界：本人综述作者简介明确 Caltech 博士受 Grubbs 指导、Harvard 博士后在 Whitesides 组；后者标课题组负责人。
+- 博士后导师：[[师承人物 - George M. Whitesides|George M. Whitesides]]。[RSC 本人访谈与简介](https://blogs.rsc.org/py/2011/08/26/polymer-chemistry-author-of-the-week-marcus-weck/)称其以博后身份加入 Whitesides 课题组；关系类型可信度：高。[旧来源](https://citeseerx.ist.psu.edu/document?doi=4079224c896c3289fb2f6242ea85bc68ba3707c0&repid=rep1&type=pdf) 本人 2021 年 CV 第 1 页将 Harvard 1998–2000 博士后研究的 Research Advisor 明确列为 George M. Whitesides。 [原档 1](https://static1.squarespace.com/static/5e96fd248eee1f233d59450d/t/60392030d126d76e8906f8c0/1614356528513/Weck+CV+Feb+2021.pdf)
+- 核查边界：本人综述作者简介明确 Caltech 博士受 Grubbs 指导、Harvard 博士后在 Whitesides 组；本人 CV 将后者明确列为该阶段 Research Advisor。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）

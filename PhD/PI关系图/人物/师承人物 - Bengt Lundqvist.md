@@ -4,4 +4,4 @@
 
 ## 师承
 
-- 博士候选课题组成员：[[人员 - Rice - Peter J. A. Nordlander - 5f681790|Peter Nordlander]]。[本人自传待重读](https://pubs.acs.org/jpccck/article/129/44/19690/3742157/Autobiography-of-Peter-Nordlander) 索引显示其博士期间的组属；原网页本轮 403，须重读，不能据此确认正式导师。关系类型可信度：低。
+- 博士生：[[人员 - Rice - Peter J. A. Nordlander - 5f681790|Peter Nordlander]]。[本人自传待重读](https://pubs.acs.org/jpccck/article/129/44/19690/3742157/Autobiography-of-Peter-Nordlander) 原网页曾返回 403；本人自传补充材料明确称 Lundqvist 为 doctoral advisor。 本人自传补充材料 List of Colleagues 的 Research Advisors 一节明确列 Bengt I. Lundqvist 为 doctoral advisor，并将 Avouris、Tully、Langreth 各列为 postdoctoral advisor；材料未逐一对应博士后岗位。 [原档 1](https://ndownloader.figshare.com/files/59378847)

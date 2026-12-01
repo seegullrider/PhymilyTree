@@ -21,7 +21,8 @@
 
 ## 师承
 
-- 核查边界：NUS 记载 2000 年 Cambridge 物理博士，之后任 St John's College Junior Research Fellow 并赴 Bell Labs 访问；博士导师未列，博士后及访问研究阶段关系未核。
+- 博士导师：[[师承人物 - Richard H. Friend|Richard H. Friend]]。华南理工大学 2019 年讲座简介明确称 Peter Ho 在 Cambridge 攻读物理博士时由 Richard Friend 指导；NUS 任职、研究领域与履历相符。该简介写 2001 年博士，既有 NUS 记录写 2000 年，年份差异待核。 [原档 1](https://www2.scut.edu.cn/materials_en/_t223/2021/0511/c23289a429112/page.htm)
+- 核查边界：NUS 记载 2000 年 Cambridge 物理博士，之后任 St John's College Junior Research Fellow 并赴 Bell Labs 访问；华南理工讲座简介称 Richard Friend 为博士指导者，博士年份写 2001，与 NUS 记录不一致；博士后及访问研究阶段关系未核。 核 Cambridge 论文记录与博士年份差异，并继续查博士后与访问阶段关系。
 - 研究与身份线索（2026-11-13）：[NUS 有机纳米器件实验室 2010 年项目档](https://phyweb.physics.nus.edu.sg/~ondl/crosslinker.php)将 Peter Ho 标为 NUS 物理系项目负责人，描述聚合物半导体异质结研究，并称项目与 Cambridge 的 Richard Friend 等组合作。该项目在其 2000 年 Cambridge 博士之后；合作本身不能证明博士或博士后指导关系，不建立师承边。
 
 

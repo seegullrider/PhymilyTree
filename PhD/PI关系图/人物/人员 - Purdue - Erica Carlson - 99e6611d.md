@@ -19,6 +19,7 @@
 - 研究方向：[[已核实方向 - 凝聚态理论|凝聚态理论]] · [[已核实方向 - 量子材料|量子材料]] · [[已核实方向 - 高温超导|高温超导]]。
 - Purdue 物理与天文学教授，研究量子材料、强关联及超导理论。 [来源](https://www.physics.purdue.edu/people/faculty/carlson.php)
 
+- Campbell 课题组官方名单将 Erica W. Carlson 列于历届 Post-doctoral Fellows。与其本人 CV 的 Boston University 博士后经历相符，组属已核，记录中沿用博士后阶段研究师长。正式导师职衔待核。 [原档 1](https://physics.bu.edu/sites/campbell-group/people/)
 ## 师承
 
 - 博士导师：[[人员 - Stanford - Steven Kivelson - bc8048c4|Steven Kivelson]]。[来源](https://www.physics.purdue.edu/~erica/EWCarlson.CV.pdf) 关系类型可信度：高；具体证据见下方核查边界。
@@ -40,6 +41,7 @@
 - 页面读取失败 [网页](https://astro.purdue.edu/people/faculty/carlson.php)：(400) Timeout fetching；待重试。
 - 页面读取失败 [网页](https://multimedia.sebts.edu/?p=8891)：Cache miss；待重试。
 - 已读取来源页 [网页](https://multimedia.sebts.edu/?p=8895)（2026-11-13T11:57:11.881Z）：已保存网页正文片段。当前片段未定位目标人物，须按姓名核对原页。（身份及关系仍待核）。
+- 已读取来源页 [网页](https://physics.bu.edu/sites/campbell-group/people/)（2026-11-19T17:32:39.599Z）：Campbell Group, People — Past Members — Post-doctoral Fellows: Erica W. Carlson.（身份及关系仍待核）。
 - 页面读取失败 [网页](https://www.physics.purdue.edu/~erica/EWCarlson.CV.pdf)：(400) Timeout fetching；待重试。
 - 已读取来源页 [网页](https://www.purdue.edu/science/hovde-distinguished-lecture-series/ericacarlson-2025-26.html)（2026-11-03T06:16:50.329Z）：In the quantum realm, particles are waves and waves are particles.  Things we take for granted about how the world works no longer seem to apply, and the line between what is and what is not gets blur（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

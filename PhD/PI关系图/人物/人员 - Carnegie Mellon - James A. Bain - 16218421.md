@@ -21,7 +21,8 @@
 ## 师承
 
 - 博士导师：[[人员 - Stanford - Bruce Clemens（荣休） - 1644787e|Bruce Clemens（荣休）]]。[本人 CV](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1462524/download-documents?artifactId=ikaM2X5r9Hz-rYxHT4hL_BjIzSbnyFNaFRFFhXofbICPhVk8YbgVSUM) 证据：Stanford 1993 博士论文条目直接列 Advisor: Professor Bruce M. Clemens；关系类型可信度：高。
-- 核查边界：本人简历明确 Stanford 博士导师 Bruce Clemens；CMU 博士后 1993–95 的导师待查。
+- 博士后导师：[[师承人物 - Mark H. Kryder|Mark H. Kryder]]。James Bain 本人履历列 CMU 1993–1995 博士后，并在 Graduate and Postdoctoral Advisors 栏列 Mark Kryder（CMU）；该栏依机构与其博士后阶段对应。 [原档 1](https://docs.wixstatic.com/ugd/0b913b_86e79216ee3943a6b0a0bb2d39e93a82.pdf)
+- 核查边界：本人简历明确 Stanford 博士导师 Bruce Clemens；本人履历导师栏列 Mark Kryder（CMU），与 1993–1995 CMU 博士后阶段对应。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）

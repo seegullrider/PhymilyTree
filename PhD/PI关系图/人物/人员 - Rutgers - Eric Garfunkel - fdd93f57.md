@@ -20,6 +20,7 @@
 
 ## 师承
 
+- 博士导师：[[师承人物 - Gabor A. Somorjai|Gabor A. Somorjai]]。Garfunkel 1983 年 Berkeley 博士论文 LBL-16594 致谢第 ix 页明确称 Gabor A. Somorjai 为 my advisor。Rutgers 履历确认 Berkeley 化学博士及 1983 年份。 [原档 1](https://fischer-tropsch.org/DOE/DOE_reports/16594/lbl-16594.pdf)
 - 核查边界：[原始资料](https://chem.rutgers.edu/eric-garfunkel-biographical) · [相关原证](https://globalaffairs.ucdavis.edu/international-conference/speakers/18/speakers18/garfunkel)。Rutgers 化学与化学生物学系本人资料核 1983 Berkeley 化学博士。 UC Davis 主办档列 Paris-Sud 和 Fudan 两处博士后，继续追博士论文及两处个人指导。
 
 

@@ -33,7 +33,8 @@
 - 博士后研究者：[[人员 - UCLA - Pedro de Souza - 9ac3852d|Pedro de Souza]]。[来源](https://bioengineering.princeton.edu/people/pedro-de-souza) 证据：Princeton 生物工程所个人页列 ODBI² fellow advisers: Howard Stone 和 Sabine Petry。关系类型可信度：高。
 - 博士后阶段研究者：[[人员 - Yale - Amir A. Pahlavan - 449375c3|Amir A. Pahlavan]]。[来源](https://pahlavan.yale.edu/sites/default/files/2026-09/Amir_Pahlavan_CV_September_2026_Revised.pdf)
 - 博士导师：[[人员 - UC Santa Barbara - L. Gary Leal - 55df2429|L. Gary Leal]]。[Caltech 博士论文目录](https://thesis.caltech.edu/499/)列 1988 PhD、Advisor L. Gary Leal；关系类型可信度：高。
-- 核查边界：Caltech 学位目录明确 Leal 为博士 advisor；Cambridge 博士后经历由 [Princeton 实验室简介](https://glennlabs.princeton.edu/people/howard-stone-phd)确认，导师待核。
+- 博士后阶段研究师长：[[师承人物 - E. J. Hinch|E. John Hinch]]。Cambridge University Press 讲者简介称 Howard Stone 在 Cambridge 做博士后时 with John Hinch；记录为博士后阶段研究师长，正式导师职衔尚待核。 [原档 1](https://www.cambridge.org/core/browse-subjects/mathematics/fluid-mechanics-hub/george-batchelor-centenary-event)
+- 核查边界：Caltech 学位目录明确 Leal 为博士 advisor；Cambridge 博士后经历由 [Princeton 实验室简介](https://glennlabs.princeton.edu/people/howard-stone-phd)确认，Cambridge University Press 讲者简介称博士后期间与 John Hinch 共事，记阶段研究师长；正式导师称谓待核。 继续查 Cambridge 博士后任命和正式导师称谓。
 
 - 博士后阶段研究者：[[人员 - MIT - Martin Z. Bazant - a80a6b1d|Martin Z. Bazant]]。MIT 技术许可办公室原档称 Bazant 在 Harvard 工程与应用科学博士后期间受 Howard A. Stone 指导，使用 under the guidance of；本人 MIT 履历确认 1997–1998 Harvard 博后。 [原档 1](https://tlo.mit.edu/industry-entrepreneurs/researchers/martin-bazant) · [原档 2](https://web.mit.edu/bazant/www/info/index.html)
 <!-- PI-AUTO-SEARCH:START -->

@@ -23,7 +23,7 @@
 
 - 博士阶段研究者：[[人员 - UC San Diego - Andrew Pun - 4450bd82|Andrew Pun]]。[本人期刊简介](https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202414791)列 2019 Columbia 化学博士 with Campos 与 Congreve；正式论文导师职衔待核。
 - 博士导师：[[人员 - MIT - Marc Baldo - 789cb121|Marc Baldo]]。[来源](https://engineering.stanford.edu/people/dan-congreve)
-- 博士后阶段研究师长：[[人员 - MIT - William A. Tisdale - 05f46f9d|William A. Tisdale]]。[来源](https://engineering.stanford.edu/people/dan-congreve) [补充来源](https://engineering.stanford.edu/people/dan-congreve) 证据：Stanford 本人简介称其 MIT 博后 with Will Tisdale，未明确正式 advisor；关系类型可信度：中。
+- 博士后导师：[[人员 - MIT - William A. Tisdale - 05f46f9d|William A. Tisdale]]。[来源](https://engineering.stanford.edu/people/dan-congreve) [补充来源](https://engineering.stanford.edu/people/dan-congreve) 证据：Stanford 本人简介称其 MIT 博后 with Will Tisdale，Tisdale 本人 CV 明确将其列为 supervised postdoctoral associate。 William A. Tisdale 本人 CV 在 Supervised Postdoctoral Associates 已完成名单列 Dan Congreve、2015–2016 年，明确记录博士后指导关系。 [原档 1](https://tisdalelab.mit.edu/wp-content/uploads/2024/04/240325-Tisdale-CV.pdf)
 - 核查边界：之后 Rowland Fellowship 为独立研究职位，不自动添加博后导师。
 
 <!-- PI-AUTO-SEARCH:START -->

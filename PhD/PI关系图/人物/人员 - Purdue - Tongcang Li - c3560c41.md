@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 量子传感|量子传感]] · [[已核实方向 - 光力学|光力学]] · [[已核实方向 - 量子光子学|量子光子学]]。
 - Purdue 物理与天文学及 ECE 教授，研究量子传感和光力学。 [来源](https://www.physics.purdue.edu/people/faculty/tcli.php)
 
+- Xiang Zhang 课题组校友名录在 Postdoctoral Scholars 栏列 Tongcang Li，年份 2014、去向 Purdue。与现有 Berkeley 博士后课题组关系一致，正式导师职衔待核。 [原档 1](https://xlab.hku.hk/alumni.html)
 ## 师承
 
 - 博士导师：[[师承人物 - Mark G. Raizen|Mark G. Raizen]]。[来源](https://www.raizenlab.ph.utexas.edu/pub/li_raizen_adphysik.pdf) 证据：本人与 Raizen 的综述文章作者简介明确称 2011 年博士研究 under the supervision of Mark Raizen。；关系类型可信度：高。
@@ -42,4 +43,5 @@
   - [Tongcang Li Research Group | Purdue University - Publications](https://sites.google.com/site/litongcang/publications)：Crawled: last month; Tongcang Li Research Group | Purdue University ... Saakshi Dikshit, "Quantum sensing with spin defects in boron nitrid（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 已读取来源页 [网页](https://sites.google.com/site/litongcang/people)（2026-11-04T09:10:04.594Z）：From left to right: Zhun Ge, Ketong Lu, Saakshi Dikshit, Xingyu Gao, Yuanbin Jin, Tongcang Li, Sumukh Vaidya, Tiahra N. Avilés González, Allen Zhao, Kunhong Shen, Junchi Feng. (9/2024) Fro m left to r（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.physics.purdue.edu/people/faculty/tcli.php)（2026-11-04T09:10:04.592Z）：2. Tian-Xing Zheng, M. Iqbal Bakti Utama, Xingyu Gao, Moumita Kar, Xiaofei Yu, Sungsu Kang, Hanyan Cai, Tengyang Ruan, David Ovetsky, Uri Zvi, Guanming Lao, Yu-Xin Wang, Omri Raz, Sanskriti Chitransh,（身份及关系仍待核）。
+- 已读取来源页 [网页](https://xlab.hku.hk/alumni.html)（2026-11-19T17:32:39.600Z）：Zhang Lab, Alumni — Postdoctoral Scholars: Tongcang Li | 2014 | Postdoc | Associate Professor, Purdue University.（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

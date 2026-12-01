@@ -20,10 +20,12 @@
 
 ## 师承
 
-- 博士候选课题组：[[师承人物 - Bengt Lundqvist|Bengt Lundqvist]]。[本人自传待重读](https://pubs.acs.org/jpccck/article/129/44/19690/3742157/Autobiography-of-Peter-Nordlander) 证据：搜索索引显示本人叙述博士期间加入其表面理论组；原网页本轮返回 403，暂仅保留低可信待核组属候选，不确证正式博士导师。关系类型可信度：低。
-- 博士后候选关系：[[师承人物 - Phaedon Avouris|Phaedon Avouris]]。[本人自传待重读](https://pubs.acs.org/jpccck/article/129/44/19690/3742157/Autobiography-of-Peter-Nordlander) 证据：搜索索引显示本人叙述接受 Avouris 的 IBM 博士后聘请；原网页本轮返回 403，聘请关系并不自动证明导师关系，暂列低可信候选。关系类型可信度：低。
+- 博士导师：[[师承人物 - Bengt Lundqvist|Bengt Lundqvist]]。[本人自传待重读](https://pubs.acs.org/jpccck/article/129/44/19690/3742157/Autobiography-of-Peter-Nordlander) 证据：搜索索引显示本人叙述博士期间加入其表面理论组；原网页曾返回 403；本人补充材料明确列其为 doctoral advisor。 本人自传补充材料 List of Colleagues 的 Research Advisors 一节明确列 Bengt I. Lundqvist 为 doctoral advisor，并将 Avouris、Tully、Langreth 各列为 postdoctoral advisor；材料未逐一对应博士后岗位。 [原档 1](https://ndownloader.figshare.com/files/59378847)
+- 博士后导师：[[师承人物 - Phaedon Avouris|Phaedon Avouris]]。[本人自传待重读](https://pubs.acs.org/jpccck/article/129/44/19690/3742157/Autobiography-of-Peter-Nordlander) 证据：搜索索引显示本人叙述接受 Avouris 的 IBM 博士后聘请；原网页曾返回 403；本人补充材料明确列其为 postdoctoral advisor。 本人自传补充材料 List of Colleagues 的 Research Advisors 一节明确列 Bengt I. Lundqvist 为 doctoral advisor，并将 Avouris、Tully、Langreth 各列为 postdoctoral advisor；材料未逐一对应博士后岗位。 [原档 1](https://ndownloader.figshare.com/files/59378847)
 - 博士后研究者：[[人员 - Rice - Alessandro Alabastri - 3ee51a41|Alessandro Alabastri]]。[来源](https://bpb-us-e1.wpmucdn.com/blogs.rice.edu/dist/9/4530/files/2020/12/Curriculum-Vitae-AND-Publications_AAlabastri_Dec2020_P.pdf) 证据：本人 CV 将其列为 2015–2018 年 Rice 博士后 advisor；关系类型可信度：高。
-- 核查边界：实验室页面确认 1985 年 Chalmers 博士及 IBM、Bell Labs、Rutgers 博士后经历；各阶段导师未列，需继续查证。
+- 博士后导师：[[人员 - Yale - John C. Tully - 406b1d72|John C. Tully]]。本人自传补充材料 List of Colleagues 的 Research Advisors 一节明确列 Bengt I. Lundqvist 为 doctoral advisor，并将 Avouris、Tully、Langreth 各列为 postdoctoral advisor；材料未逐一对应博士后岗位。 [原档 1](https://ndownloader.figshare.com/files/59378847)
+- 博士后导师：[[师承人物 - David C. Langreth|David C. Langreth]]。本人自传补充材料 List of Colleagues 的 Research Advisors 一节明确列 Bengt I. Lundqvist 为 doctoral advisor，并将 Avouris、Tully、Langreth 各列为 postdoctoral advisor；材料未逐一对应博士后岗位。 [原档 1](https://ndownloader.figshare.com/files/59378847)
+- 核查边界：实验室页面确认 1985 年 Chalmers 博士及 IBM、Bell Labs、Rutgers 博士后经历；本人自传补充材料列明博士及博士后导师；三位博士后导师与各岗位的对应仍待核。 核博士后导师与 IBM、Bell Labs、Rutgers 各岗位的对应。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）

@@ -20,8 +20,9 @@
 
 ## 师承
 
-- 博士课题组负责人：[[师承人物 - Ilija Zeljkovic|Ilija Zeljkovic]]。[来源](https://www.physics.nus.edu.sg/colloquium-2024-may-he-zhao/)
-- 博士后课题组负责人：[[人员 - Columbia - Abhay Narayan Pasupathy - bd81ed25|Abhay Narayan Pasupathy]]。[来源](https://www.physics.nus.edu.sg/colloquium-2024-may-he-zhao/)
+- 博士导师：[[师承人物 - Ilija Zeljkovic|Ilija Zeljkovic]]。[来源](https://www.physics.nus.edu.sg/colloquium-2024-may-he-zhao/) 本人 CV 第 1 页将 Boston College 物理博士（2014–2020）与该校博士后（2020-10 至 2021-03）的 Advisor 均列 Ilija Zeljkovic，并将 Brookhaven 博士后（2021-04 至 2024-07）Advisor 列 Abhay Pasupathy。FSU 院系页核对其任职及研究方向。 [原档 1](https://quaphy.github.io/Zhaolab/Images/HZ_CV.pdf)
+- 博士后导师：[[人员 - Columbia - Abhay Narayan Pasupathy - bd81ed25|Abhay Narayan Pasupathy]]。[来源](https://www.physics.nus.edu.sg/colloquium-2024-may-he-zhao/) 本人 CV 第 1 页将 Boston College 物理博士（2014–2020）与该校博士后（2020-10 至 2021-03）的 Advisor 均列 Ilija Zeljkovic，并将 Brookhaven 博士后（2021-04 至 2024-07）Advisor 列 Abhay Pasupathy。FSU 院系页核对其任职及研究方向。 [原档 1](https://quaphy.github.io/Zhaolab/Images/HZ_CV.pdf)
+- 博士后导师：[[师承人物 - Ilija Zeljkovic|Ilija Zeljkovic]]。本人 CV 第 1 页将 Boston College 物理博士（2014–2020）与该校博士后（2020-10 至 2021-03）的 Advisor 均列 Ilija Zeljkovic，并将 Brookhaven 博士后（2021-04 至 2024-07）Advisor 列 Abhay Pasupathy。FSU 院系页核对其任职及研究方向。 [原档 1](https://quaphy.github.io/Zhaolab/Images/HZ_CV.pdf)
 - 核查边界：NUS 2024 讲座简介称 Boston College 博士来自 Zeljkovic 组、Brookhaven 博后在 Pasupathy 组；分别记博士及博士后课题组负责人，正式导师需学位论文或本人 CV 进一步确认。Boston College 组校友页确认 FSU 同一人：https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/labs/Zeljkovic-Lab/people.html 。
 
 

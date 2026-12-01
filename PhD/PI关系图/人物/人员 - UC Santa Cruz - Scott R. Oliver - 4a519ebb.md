@@ -20,7 +20,7 @@
 
 ## 师承
 
-- 博士后课题组负责人：[[师承人物 - George M. Whitesides|George M. Whitesides]]。[Whitesides 组校友名单](https://www.gmwgroup.harvard.edu/resources)列 Scott Oliver 为 1997-07-15 至 2000-07-14 的 Postdoctoral Fellow，并列 UCSC 化学系及 soliver@ucsc.edu，与[学校目录](https://campusdirectory.ucsc.edu/cd_detail?uid=soliver)一致。组属可信度：高；名单未写正式 advisor 或 supervisor。
+- 博士后导师：[[师承人物 - George M. Whitesides|George M. Whitesides]]。[Whitesides 组校友名单](https://www.gmwgroup.harvard.edu/resources)列 Scott Oliver 为 1997-07-15 至 2000-07-14 的 Postdoctoral Fellow，并列 UCSC 化学系及 soliver@ucsc.edu，与[学校目录](https://campusdirectory.ucsc.edu/cd_detail?uid=soliver)一致。组属可信度：高；名单未写正式 advisor 或 supervisor。 Oliver 本人组站 CV 明确将 George M. Whitesides 列为 Postdoctoral Advisor，并列 Harvard 1997–1999 博后；Whitesides 组既有名录写 1997-07-15 至 2000-07-14，时间差异保留待核。UCSC 目录核实身份与化学及生物化学系任职。 [原档 1](https://oliverlab.weebly.com/oliver-cv.html)
 
 - 博士导师：[[师承人物 - Geoffrey A. Ozin|Geoffrey A. Ozin]]。[Binghamton 大学 2003 年报道](https://discovere.binghamton.edu/news/a-rare-find-bu-materials-scientist-lands-500k-nsf-career-award-with-unprecedented-approach-to-synthetics-832.html)明确称 Ozin 为 Oliver 的 graduate advisor，并引述 Ozin 对其 thesis 工作的回忆；[UCSC 学校目录](https://campusdirectory.ucsc.edu/cd_detail?uid=soliver)确认 Toronto 无机化学博士、Harvard 博后及多孔材料研究，与报道吻合。此前仅依据 RSC 搜索索引的候选现由可读校方报道确证。关系可信度：高。
 

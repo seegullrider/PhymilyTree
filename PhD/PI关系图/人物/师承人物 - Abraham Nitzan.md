@@ -7,5 +7,5 @@
 
 ## 师承
 
-- 博士后阶段研究者：[[人员 - Princeton - Joseph E. Subotnik - d578d271|Joseph E. Subotnik]]。[来源](https://chemistry.princeton.edu/news/theoretical-chemist-joseph-subotnik-to-join-princeton-chemistry/)
+- 博士后研究者：[[人员 - Princeton - Joseph E. Subotnik - d578d271|Joseph E. Subotnik]]。[来源](https://chemistry.princeton.edu/news/theoretical-chemist-joseph-subotnik-to-join-princeton-chemistry/)
 [建立节点的来源](https://chemistry.princeton.edu/news/theoretical-chemist-joseph-subotnik-to-join-princeton-chemistry/)。

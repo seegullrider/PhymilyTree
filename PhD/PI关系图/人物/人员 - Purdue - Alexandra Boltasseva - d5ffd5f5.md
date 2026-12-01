@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 纳米光子学|纳米光子学]] · [[已核实方向 - 等离激元|等离激元]] · [[已核实方向 - 光学超材料|光学超材料]]。
 - Purdue 电气与计算机工程教授，材料工程 courtesy 任职，研究纳米光子学和光学超材料。 [来源](https://engineering.purdue.edu/MSE/people/ptProfile?group_id=11984&resource_id=46150) [Purdue Birck 中心](https://birck.research.purdue.edu/directory/alexandra-boltasseva/)列其研究纳米光子与光学材料。
 
+- 2025 年本人 CV 列 COM·DTU 博士后 2005–2007、助理教授 2007–2008。本人在纽约科学院文章中说明，博后期间曾向自己以前的博士导师请教，文中另具名 Sergey Bozhevolnyi 为博士阶段的导师，并称双方后来仍有合作。本人 CV 与自述均未具名 DTU 博后导师。 [原档 1](https://engineering.purdue.edu/~aeb/2025-06-CV-Alexandra-Boltasseva.pdf) · [原档 2](https://www.nyas.org/ideas-insights/blog/overcoming-doubts-with-help-from-role-models/)
 ## 师承
 
 - 博士生：[[人员 - Rice - Gururaj Naik - 9ed593e0|Gururaj Naik]]。[来源](https://docs.lib.purdue.edu/dissertations/AAI3605040/) 证据：Purdue 博士论文馆藏将 Boltasseva 列为 advisor；其本人 Purdue 学生指导列表进一步明确为 Alexandra Boltasseva；关系类型可信度：高。
@@ -48,11 +49,12 @@
 - 已读取来源页 [网页](https://engineering.purdue.edu/ECE/People/Faculty/Faculty/ptProfile?group_id=2571&resource_id=46150)（2026-11-05T13:54:53.098Z）：# Alexandra Boltasseva - Elmore Family School of Electrical and Computer Engineering - Purdue University © 2026 Purdue University†www.purdue.edu | An equal access/equal opportunity university†www.purd（身份及关系仍待核）。
 - 已读取来源页 [网页](https://engineering.purdue.edu/~aeb/)（2026-11-05T14:00:15.354Z）：Image: Alexandra Boltasseva, Assistant Professor Image: Purdue University logo March 2025: Our paper Synthesis of a 2D tungsten MXene for electrocatalysis†www.nature.com came out in Nature Synthesis.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://engineering.purdue.edu/~aeb/2024-01-CV-Alexandra-Boltasseva-v1.pdf)（2026-11-10T08:50:05.566Z）：Postdoctoral dates and funding verified. CV PhD line parenthetically names S. Bozhevolnyi.（身份及关系仍待核）。
-- 页面读取失败 [网页](https://engineering.purdue.edu/~aeb/2025-06-CV-Alexandra-Boltasseva.pdf)：(429) Too Many Requests；待重试。
+- 已读取来源页 [网页](https://engineering.purdue.edu/~aeb/2025-06-CV-Alexandra-Boltasseva.pdf)（2026-11-19T15:29:07.696Z）：Post. Doc. at COM•DTU, Technical University of Denmark 2005–2007.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://engineering.purdue.edu/~aeb/short_CV.shtml)（2026-11-10T08:50:05.566Z）：Short CV lists DTU Fotonik postdoctoral appointment 2005–2007 and assistant professor appointment 2007–2008.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://mailman.ecn.purdue.edu/archives/list/bnc-all%40ecn.purdue.edu/2007/4/)（2026-11-09T23:46:36.773Z）：2007 年 Purdue 活动档案称曾任 DTU COM 博后，至 2007 年 4 月已任该系助理教授。（身份及关系仍待核）。
 - 页面读取失败 [网页](https://onlinelibrary.wiley.com/doi/full/10.1002/lpor.200810071)：URL [网址略] is not accessible via the Codex web tool；待重试。
 - 已读取来源页 [网页](https://orbit.dtu.dk/en/publications/integrated-optics-components-utilizing-long-range-surface-plasmon/)（2026-11-10T21:18:57.074Z）：博士论文题名及出版年已核。（身份及关系仍待核）。
 - 页面读取失败 [网页](https://orbit.dtu.dk/files/2546725/Alexandra-Boltasseva-PhD-Thesis_2006.pdf)：(403) Forbidden；需另找可访问的原始来源。
+- 已读取来源页 [网页](https://www.nyas.org/ideas-insights/blog/overcoming-doubts-with-help-from-role-models/)（2026-11-19T15:29:07.697Z）：During her postdoctoral work she describes speaking with “my former PhD advisor”.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.optica.org/History/Biographies/bios/Alexandra_Boltasseva)（2026-11-10T21:18:57.075Z）：核双院系和光子学方向。（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

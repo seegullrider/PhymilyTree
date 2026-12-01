@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 高分子化学|高分子化学]] · [[已核实方向 - 软物质|软物质]] · [[已核实方向 - 聚合物自组装|聚合物自组装]]。
 - Stony Brook 化学教授，研究高分子合成与组装；注意与 Caltech 的 Robert H. Grubbs 是不同的人。 [来源](https://www.stonybrook.edu/commcms/chemistry/people/faculty_profiles/grubbs-barney.php)
 
+- Bates 课题组校友档在博士后栏列 Robert Barney Grubbs，任期为 Minnesota 1998–2001，另列 Cornell 1998 博士和 Stony Brook 化学系，核对身份与时间。正式指导职衔仍待核。 [原档 1](https://bates.cems.umn.edu/people/alumni)
 ## 师承
 
 - 博士后研究者：[[人员 - University of Connecticut - Yang Qin - 2c452002|Yang Qin]]。[来源](https://chem.scu.edu.cn/info/1037/2330.htm) 证据：2010 报告履历列 Brookhaven research associate 的 Advisor Robert B. Grubbs；本人 2018 作者简介将 2009 至 2010 年 Brookhaven 经历列为第二段博士后，见 https://par.nsf.gov/servlets/purl/10081879；ACS 名录确认此人为 Stony Brook 和 Brookhaven 两地任职的 Robert B. Grubbs，非 Robert H. Grubbs；关系类型可信度：高。
@@ -35,6 +36,7 @@
   - [OVPR Seed Grant Awardees](https://www.stonybrook.edu/proposal-development/funding-opportunities/ori-seed-grant-program/ori-seed-grant-awardees.html)：Crawled: today; Jeffrey Lipshultz and Robert B. (Barney) Grubbs, Department of Chemistry ... Dominik Schneble and Eden Figueroa, Department of Physics and Astronomy, Stony Brook University, Olli-Pentti Saira, Computational Science Initiativ（摘要未见完整姓名，须核对；关系未判定，可信度未评估）
 - 检索类型：博士及博士后；检索时间：2026-11-03T04:16:00.955Z
   - [OVPR Seed Grant Awardees](https://www.stonybrook.edu/proposal-development/funding-opportunities/ori-seed-grant-program/ori-seed-grant-awardees.html)：Crawled: today; Jeffrey Lipshultz and Robert B. (Barney) Grubbs, Department of Chemistry ... Anil Yazici, Department of Civil Engineering, Donovan Finn, School of Marine and Atmospheric Sciences, and Clara Tran, Stony Brook University Libra（摘要未见完整姓名，须核对；关系未判定，可信度未评估）
+- 已读取来源页 [网页](https://bates.cems.umn.edu/people/alumni)（2026-11-19T21:36:43.919Z）：Robert Barney Grubbs — Postdoctoral Researcher, University of Minnesota (1998–2001).（身份及关系仍待核）。
 - 已读取来源页 [网页](https://researchconnect.stonybrook.edu/en/persons/robert-b-grubbs/)（2026-11-12T09:53:38.205Z）：# Robert B. Grubbs * Professor, Chemistry †orcid.orghttps://orcid.org/0000-0002-3698-3614†orcid.org（身份及关系仍待核）。
 - 页面读取失败 [网页](https://researchconnect.suny.edu/en/persons/robert-b-grubbs/)：Cache miss；待重试。
 - 已读取来源页 [网页](https://www.stonybrook.edu/proposal-development/funding-opportunities/ori-seed-grant-program/ori-seed-grant-awardees.html)（2026-11-05T11:46:52.034Z）：Lisa Muratori†healthprofessions.stonybrookmedicine.edu, Department of Physical Therapy, Petar Djuric, Department of Electrical Engineering, Shubham Jain†www3.cs.stonybrook.edu, Department of Computer （身份及关系仍待核）。

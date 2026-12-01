@@ -24,6 +24,7 @@
 - 博士导师：[[师承人物 - J. W. Morris Jr|J. W. Morris Jr.]]。[来源](https://studylib.net/doc/8220297/andrew-m.-minor) 本人 CV 镜像在 Berkeley 2002 年材料博士条目明确列 J. W. Morris Jr. 为 Advisor，并列论文 In situ Nanoindentation in a TEM。硕士条目另列同一导师。
 - 核查边界：可访问的本人 CV 镜像列 2002 年 Berkeley 博士导师 J. W. Morris Jr.；博士后阶段导师未核实，CV 列毕业后研究员任职。 本人 CV 列 2003–2008 年 LBNL 国家电子显微中心 Staff Scientist 和 2005–2009 年 TEAM 项目任用，LBNL 2006 年同期档核原位 TEM 与纳米尺度形变研究。2002 年授位至 2003 年任职前的履历继续查。已核履历未见独立博士后任用。 [本人 CV 镜像](https://studylib.net/doc/8220297/andrew-m.-minor) [Berkeley 材料系原档](https://mse.berkeley.edu/people_new/minor/) [LBNL 2006 年原档](https://history.lbl.gov/Publications/Currents/Archive/Aug-18-2006.html)
 
+- 博士后研究者：[[人员 - UC Berkeley - Mary Scott - 4e666c8e|Mary Scott]]。本人 2026 年 CV 第 1 页列 UCLA 2009–2015 物理博士及同期 Graduate Research Assistant 的 Advisor 为 Jianwei (John) Miao，另列 Berkeley 2015–2017 博士后 Advisor 为 Andrew M. Minor。 [原档 1](https://scott.mse.berkeley.edu/wp-content/uploads/2026/10/1-Mary-Scott-CV-2026-10-27.pdf)
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）
 

@@ -45,6 +45,7 @@
 - 已读取来源页 [网页](https://dornsife.usc.edu/chemistry/joint-appointment-faculty/)（2026-11-12T09:20:20.199Z）：化学系现行联聘名录的可检索文本未见 Cronin；作者履历所列历史联聘保留。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://dornsife.usc.edu/profile/stephen-cronin/)（2026-11-03T07:13:50.517Z）：* Alice, George and Harold Kachigian Center for Active Learning in International Studies USC Dornsife faculty and staff may update profiles via MyDornsife.†mydornsife.usc.edu（身份及关系仍待核）。
 - 页面读取失败 [网页](https://dspace.mit.edu/entities/publication/0af7a89c-825c-442d-8ee0-83cd797d49a5)：Cache miss；待重试。
+- 页面读取失败 [网页](https://dspace.mit.edu/server/api/core/items/0af7a89c-825c-442d-8ee0-83cd797d49a5)：(429) Too Many Requests；待重试。
 - 已读取来源页 [网页](https://minghsiehece.usc.edu/wp-content/uploads/2017/08/74773-2011researchbook.pdf)（2026-11-03T07:14:03.880Z）：Associate Professor; Ph.D., Stanford University, 1994. Design, synthesis, analysis, and formal verification of performance analysis and synthesis, and applications in music information retrieval and d（身份及关系仍待核）。
 - 已读取来源页 [网页](https://viterbi.usc.edu/directory/faculty/Cronin/Stephen)（2026-11-12T09:20:20.199Z）：现行 USC Viterbi 列 ECE 和物理系任用，核 MIT 博士和 Harvard 博士后研究。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://viterbischool.usc.edu/news/2021/12/four-viterbi-faculty-receive-durip-funding/)（2026-11-03T07:13:50.518Z）：Funded by ARO, the lab of Stephen Cronin, professor of Electrical Engineering, Physics, and Chemistry, is studying the photoconversion of greenhouse gasses into hydrocarbon fuels. Says Cronin about th（身份及关系仍待核）。

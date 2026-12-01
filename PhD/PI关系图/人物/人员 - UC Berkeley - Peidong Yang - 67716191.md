@@ -19,6 +19,7 @@
 - 研究方向：[[已核实方向 - 半导体纳米线|半导体纳米线]] · [[已核实方向 - 纳米光子学|纳米光子学]] · [[已核实方向 - 量子材料|量子材料]]。
 - 化学及材料系教授，研究半导体纳米线与纳米光电材料；其本人简历及 PNAS 人物报道确定 Charles Lieber 为博士导师、Santa Barbara 为 Galen Stucky 组。 [来源](https://chemistry.berkeley.edu/people/peidong-yang)
 
+- Stucky 组历届成员名录具名 Peidong Yang，职务栏为 RA。结合既有履历保留 UCSB 博士后组属，正式导师职衔待核。 [原档 1](https://labs.chem.ucsb.edu/stucky/galen/stuckygroup/Past.html)
 ## 师承
 
 - 博士课题组成员：[[人员 - Ohio State - Yiying Wu - f93ba010|Yiying Wu]]。Ohio State 本人简介称 2003 年 Berkeley 博士 with Peidong Yang；Yang 课题组博士校友名录列 Yiying Wu、Ohio State 去向。确认组属，正式论文 advisor 待核。 [来源1](https://www.chemistry.ohio-state.edu/people/wu.531)；[来源2](https://nanowires.berkeley.edu/people/)
@@ -48,5 +49,6 @@
 - 检索类型：博士及博士后；检索时间：2026-11-03T09:22:02.507Z
   - [UC Berkeley](https://escholarship.org/content/qt5tk2t59k/qt5tk2t59k.pdf)：Published: last year; First and foremost, I acknowledge and thank my graduate advisor Professor Peidong Yang. ... Throughout my graduate journey, I have had the pleasure of working with many PhD ... Dohyung Kim especially, not only for bein（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 页面读取失败 [网页](https://escholarship.org/content/qt5tk2t59k/qt5tk2t59k.pdf)：；待重试。
+- 已读取来源页 [网页](https://labs.chem.ucsb.edu/stucky/galen/stuckygroup/Past.html)（2026-11-19T22:44:37.773Z）：Stucky Group: Past Members — Peidong Yang | RA.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://vcresearch.berkeley.edu/faculty/peidong-yang)（2026-11-03T09:22:07.884Z）：Peidong Yang is a chemist and materials scientist whose research lies at the intersection of nanoscience, energy conversion, and synthetic biology. He is internationally recognized for pioneering work（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

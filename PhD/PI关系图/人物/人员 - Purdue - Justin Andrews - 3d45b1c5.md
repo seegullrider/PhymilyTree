@@ -21,8 +21,8 @@
 ## 师承
 
 - 博士导师：[[人员 - Texas A&M - Sarbajit Banerjee - 7e6c00a9|Sarbajit Banerjee]]。[来源](https://stories.tamu.edu/news/2021/04/23/texas-am-announces-2021-distinguished-graduate-student-award-recipients/) 关系类型可信度：高；具体证据见下方核查边界。
-- 博士后阶段研究师长：[[人员 - Princeton - Mircea Dincă - a3d05126|Mircea Dincă]]。[来源](https://www.chem.purdue.edu/media/news/2023/fall_faculty.html) 关系类型可信度：中；具体证据见下方核查边界。
-- 核查边界：Texas A&M 2021 年研究生奖官方名单明确 Faculty Advisor 为 Sarbajit Banerjee，Purdue 介绍确认博士 with Banerjee；[MIT 化学系](https://chemistry.mit.edu/chemistry-news/justin-andrews-named-a-2023-cas-future-leader/)称其为 Dincă 实验室博士后，Purdue 介绍称 worked with Dincă，标博士后阶段研究师长。Purdue 教师页列博士 2020 而 2023 招聘介绍写 2021，年度差异待核。
+- 博士后导师：[[人员 - Princeton - Mircea Dincă - a3d05126|Mircea Dincă]]。[来源](https://www.chem.purdue.edu/media/news/2023/fall_faculty.html) 关系类型可信度：中；具体证据见下方核查边界。 Justin L. Andrews 本人 CV 第 1 页在 MIT 2021 年 1 月至 2023 年 8 月 Postdoctoral Research Associate 条目下明确列 Advisor: Prof. Mircea Dincă。 [原档 1](https://www.inorganicmaterialslab.com/_files/ugd/169eb8_1fe1b8f2cc174e15804ccb7b3e77bd5c.pdf)
+- 核查边界：Texas A&M 2021 年研究生奖官方名单明确 Faculty Advisor 为 Sarbajit Banerjee，Purdue 介绍确认博士 with Banerjee；[MIT 化学系](https://chemistry.mit.edu/chemistry-news/justin-andrews-named-a-2023-cas-future-leader/)称其为 Dincă 实验室博士后，Purdue 介绍称 worked with Dincă，本人 CV 将 Dincă 明列为博士后 Advisor。Purdue 教师页列博士 2020 而 2023 招聘介绍写 2021，年度差异待核。
 
 
 <!-- PI-AUTO-SEARCH:START -->

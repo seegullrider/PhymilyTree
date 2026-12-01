@@ -20,8 +20,9 @@
 
 ## 师承
 
-- 博士论文委员会主席：[[师承人物 - Jianwei Miao|Jianwei Miao]]。[来源](https://grad.ucla.edu/gasaa/hooding/hoodingbooklet.pdf) 证据：UCLA 2015 博士授帽手册第 11 页说明列出 dissertation chair/co-chair，第 53 页 Mary Cooper Scott 的对应人员为 Jianwei Miao；关系类型可信度：高。
+- 博士导师：[[师承人物 - Jianwei Miao|Jianwei Miao]]。[来源](https://grad.ucla.edu/gasaa/hooding/hoodingbooklet.pdf) 证据：UCLA 2015 博士授帽手册第 11 页说明列出 dissertation chair/co-chair，第 53 页 Mary Cooper Scott 的对应人员为 Jianwei Miao；关系类型可信度：高。 本人 2026 年 CV 第 1 页列 UCLA 2009–2015 物理博士及同期 Graduate Research Assistant 的 Advisor 为 Jianwei (John) Miao，另列 Berkeley 2015–2017 博士后 Advisor 为 Andrew M. Minor。 [原档 1](https://scott.mse.berkeley.edu/wp-content/uploads/2026/10/1-Mary-Scott-CV-2026-10-27.pdf)
 - 博士后经历：Lawrence Berkeley National Laboratory 的 Molecular Foundry 人员页明确列 University of California, Berkeley 博士后研究；页面未列指导者，博士后导师待核。[机构履历](https://foundry.lbl.gov/about/staff/mary-scott/)
+- 博士后导师：[[人员 - UC Berkeley - Andrew Minor - 9bb1782b|Andrew M. Minor]]。本人 2026 年 CV 第 1 页列 UCLA 2009–2015 物理博士及同期 Graduate Research Assistant 的 Advisor 为 Jianwei (John) Miao，另列 Berkeley 2015–2017 博士后 Advisor 为 Andrew M. Minor。 [原档 1](https://scott.mse.berkeley.edu/wp-content/uploads/2026/10/1-Mary-Scott-CV-2026-10-27.pdf)
 - 核查边界：UCLA 手册说明列示者为 dissertation chair / co-chair；博士论文正式导师和 Berkeley 博士后指导者待进一步核实。
 
 <!-- PI-AUTO-SEARCH:START -->

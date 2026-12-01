@@ -20,7 +20,8 @@
 
 ## 师承
 
-- 核查边界：学校简历列 Ohio University 1986–1992 凝聚态物理硕博经历；博士导师及博士后经历、指导者仍待查证。
+- 博士导师：[[师承人物 - Ronald L. Cappelletti|Ronald L. Cappelletti]]。Ohio University 物理与天文系校友名录将 Michael Sumption 列为 1992 年凝聚态博士，明确写 advised by Dr. Ronald Cappelletti；Ohio State 本人教师页的 Ohio University 1986–1992 凝聚态硕博经历与之相符。 [原档 1](https://www.ohio.edu/cas/physics-astronomy/careers/alumni) · [原档 2](https://people.engineering.osu.edu/people/sumption.3)
+- 核查边界：学校简历列 Ohio University 1986–1992 凝聚态物理硕博经历；博士导师 Ronald L. Cappelletti 已据校友名录确认；其他博士阶段师长及博士后经历、指导者仍待查证。 继续核对博士论文中其他研究师长的具体身份与博士后经历。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）

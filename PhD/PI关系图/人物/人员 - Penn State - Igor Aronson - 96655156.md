@@ -20,7 +20,8 @@
 
 ## 师承
 
-- 核查边界：学校页标题拼作 Aronson，但本人[论文作者简介](https://par.nsf.gov/servlets/purl/10155803)及论文列表拼作 Aranson，邮箱一致；保留原节点名并记录拼写差异。学校资料列 1987 Gorky 应用物理研究所博士，本人文章称 Nizhniy Novgorod State University 博士、当地应用物理研究所博士后，学位授予单位的说法有差异，导师均未证实。
+- 博士导师：[[师承人物 - Mikhail I. Rabinovich|Mikhail I. Rabinovich]]。Igor S. Aranson 在 Physics–Uspekhi 作者问答中以第一人称将 Michael Izrailevich Rabinovich 称为 my PhD adviser；人物页已记载 Aranson 与 Aronson 拼写差异。学位授予机构的不同记载仍待核。 [原档 1](https://ufn.ru/dates/konkurs2013/aranson_e.html)
+- 核查边界：学校页标题拼作 Aronson，但本人[论文作者简介](https://par.nsf.gov/servlets/purl/10155803)及论文列表拼作 Aranson，邮箱一致；保留原节点名并记录拼写差异。学校资料列 1987 Gorky 应用物理研究所博士，本人文章称 Nizhniy Novgorod State University 博士、当地应用物理研究所博士后，学位授予单位的说法有差异；本人问答明确称 Rabinovich 为博士导师，博士后导师仍待核。 继续核对博士学位授予单位和博士后导师。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）

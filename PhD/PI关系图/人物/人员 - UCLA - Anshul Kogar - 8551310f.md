@@ -19,6 +19,7 @@
 - 研究方向：[[已核实方向 - 凝聚态实验|凝聚态实验]] · [[已核实方向 - 电荷密度波|电荷密度波]] · [[已核实方向 - 超快电子衍射|超快电子衍射]]。
 - UCLA 物理助理教授（院系页面职衔），研究凝聚态和非平衡量子物态。 [来源](https://www.pa.ucla.edu/faculty-websites/kogar.html)
 
+- UCLA 2019 年新教师介绍记载 Kogar 曾先后在 Argonne National Laboratory 和 MIT 从事博士后研究。Argonne 段的日期及指导者待核；MIT 既有 Gedik 组关系保留。 [原档 1](https://physicalsciences.ucla.edu/welcoming-2019-new-faculty/)
 ## 师承
 
 - 博士后受指导者：[[师承人物 - Sandeep Joy|Sandeep Joy]]。[本人履历](https://sandeep-joy.github.io/cv/) 证据：Joy 将 Kogar 列为 UCLA 博士后 supervisor。关系类型可信度：高。

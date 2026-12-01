@@ -22,7 +22,7 @@
 
 - 博士阶段研究者：[[人员 - Duke - Joshua Socolar - ef5eb10a|Joshua Socolar]]。[来源](https://studylib.net/doc/11436685/duke-t-physics)
 - 博士后研究者候选：[[人员 - University of Michigan, Ann Arbor - Xiaoming Mao - 87e20260|Xiaoming Mao]]。[来源](https://arxiv.org/abs/1008.2037)
-- 博士生候选：[[人员 - Yale - Corey O’Hern - bd74faf6|Corey O’Hern]]。[来源](https://academictree-staging.thetransmitter.org/physics/peopleinfo.php?pid=171012)
+- 博士生：[[人员 - Yale - Corey O’Hern - bd74faf6|Corey O’Hern]]。[来源](https://academictree-staging.thetransmitter.org/physics/peopleinfo.php?pid=171012) 1999 年宾夕法尼亚大学物理与天文系博士论文题页明确列 Tom Lubensky 为 Supervisor of Dissertation。致谢称 “Choosing Tom Lubensky as my advisor at Penn was an excellent decision”。 [原档 1](https://jamming.research.yale.edu/files/thesis.pdf) · [原档 2](https://jamming.research.yale.edu/people.html)
 - 博士后研究者：[[人员 - University of Chicago - Vincenzo Vitelli - 6e24ab10|Vincenzo Vitelli]]。[来源](https://home.uchicago.edu/~vitelli/media/CV.pdf) [本人 CV](https://home.uchicago.edu/~vitelli/media/CV.pdf)在 2006–2009 Penn 博后项明确列 Advisors Andrea Liu、Randall Kamien 和 Tom Lubensky；关系类型可信度：高。
 - 博士导师：[[师承人物 - Paul C. Martin|Paul C. Martin]]。[来源](https://www.nasonline.org/directory-entry/tom-c-lubensky-ekj9gb/) [Tel Aviv 大学 IAS 履历](https://ias.tau.ac.il/sackler-past-fellows-and-lecturers-new)明确 Harvard PhD under the supervision of Paul Martin。关系类型可信度：高。
 - 博士后课题组：[[师承人物 - Pierre-Gilles de Gennes|Pierre-Gilles de Gennes]]。[来源](https://www.nasonline.org/directory-entry/tom-c-lubensky-ekj9gb/) [Tel Aviv IAS 履历](https://ias.tau.ac.il/sackler-past-fellows-and-lecturers-new)称法国博士后 fellowship 在 de Gennes research group；不推断正式导师。

@@ -9,3 +9,4 @@
 
 - 博士生候选：[[人员 - UCLA - George Grüner - f45bcfeb|George Grüner]]。[来源](https://mta.hu/data/dokumentumok/magyar_tudomanyossag_kulfoldon/MTA_MTK_Eb_hirlevel_2020_12_15.pdf) 证据：匈牙利科学院资料称其毕业后加入 Zawadowski 所带固体物理团队，并未说其博士 advisor，保留候选。关系类型可信度：低（候选）。
 [建立节点的来源](https://mta.hu/data/dokumentumok/magyar_tudomanyossag_kulfoldon/MTA_MTK_Eb_hirlevel_2020_12_15.pdf)。
+- 博士生：[[人员 - UC Davis - Gergely T. Zimanyi - 3c96190a|Gergely T. Zimanyi]]。Zimányi 本人自述 Reflexiók 第 2 页在 KFKI 撰写毕业论文和博士论文的段落中，称 “témavezetőm, Zawadowski professzor”（我的导师 Zawadowski 教授）。本人 CV 列 Eötvös 大学物理博士 1982–1985。 [原档 1](http://fizika.fazekas.hu/wp-content/uploads/pdf/fazekasban_kezd_Zimanyi_CV.pdf?_t=1619366224) · [原档 2](https://wigner.hu/sites/default/files/inline-files/GergelyZimanyi.pdf)

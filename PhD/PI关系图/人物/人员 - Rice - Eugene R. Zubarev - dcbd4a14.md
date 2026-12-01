@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 纳米材料|纳米材料]] · [[已核实方向 - 胶体自组装|胶体自组装]] · [[已核实方向 - 高分子材料|高分子材料]]。
 - Rice 化学系人物资料说明其研究胶体金属纳米结构、聚合物杂化材料和自组装。 [来源](https://profiles.rice.edu/faculty/eugene-zubarev)
 
+- Rice 院系档分列 UIUC 1996–1998 和 Northwestern 1998–2002 两段博士后。Northwestern 的 Stupp 组既有校友名册列 1998–2002；Illinois 阶段及个人正式指导职衔待进一步核实。 [原档 1](https://profiles.rice.edu/faculty/eugene-zubarev)
 ## 师承
 
 - 博士阶段研究师长：[[师承人物 - Raisa V. Talroze|Raisa V. Talroze]]。[期刊获奖者简介](https://onlinelibrary.wiley.com/doi/full/10.1002/anie.201505594) 证据：文章称其为博士研究与 Talroze 工作；未明称正式论文 advisor；关系类型可信度：高。
@@ -37,6 +38,7 @@
 - 检索类型：博士及博士后；检索时间：2026-11-03T03:36:00.265Z
   - [RICE UNIVERSITY](https://repository.rice.edu/bitstreams/f685b817-2d0f-4081-81f2-d62713ac757c/download)：Published: 8 months ago; First, I would like to thank my research advisor, Prof. Eugene R. Zubarev, for his ... Biswal, for finding the time in their busy schedules to participate in my PhD defense. ... who made my time at Rice a wonderful （姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 已读取来源页 [网页](https://chemistry.rice.edu/sites/g/files/bxs3986/files/2023-06/Chem%20brochure%20final%206.23.23.pdf)（2026-11-06T03:26:37.235Z）：Rice chemistry graduate brochure: Eugene R. Zubarev, Ph.D. Russian Academy of Sciences, 1996; organic and polymer chemistry and self-assembling molecules. The brochure does not establish an advisor.（身份及关系仍待核）。
+- 已读取来源页 [网页](https://profiles.rice.edu/faculty/eugene-zubarev)（2026-11-19T19:36:37.117Z）：Rice faculty biography — Eugene Zubarev, Education: Postdoctoral Research Associate, University of Illinois at Urbana-Champaign, 1996-1998; Postdoctoral Research Associate, Northwestern University, 19（身份及关系仍待核）。
 - 页面读取失败 [网页](https://repository.rice.edu/bitstreams/f685b817-2d0f-4081-81f2-d62713ac757c/download)：Rice 学位论文下载页面缓存缺失；待重试。
-- 页面读取失败 [网页](https://www.sciencedirect.com/author/35598534100/eugene-r-zubarev)：Failed to fetch https://www.sciencedirect.com/author/35598534100/eugene-r-zubarev: (429) Too Many Requests；待重试。
+- 页面读取失败 [网页](https://www.sciencedirect.com/author/35598534100/eugene-r-zubarev)：(429) Too Many Requests；待重试。
 <!-- PI-AUTO-SEARCH:END -->

@@ -8,6 +8,7 @@
 - [[院校 - Rice|Rice University]]；[[已核实单位 - Rice - 物理与天文学系|物理与天文学系]]教授。[学校个人页](https://profiles.rice.edu/faculty/randall-g-hulet)
 - [[已核实方向 - 原子分子光学|原子分子光学]] · [[已核实方向 - 凝聚相量子模拟|凝聚相量子模拟]]：超冷原子、费米超流和光晶格模拟凝聚态模型。[学校个人页](https://profiles.rice.edu/faculty/randall-g-hulet)
 
+- MIT 对 Daniel Kleppner 的采访中，Kleppner 明确称 Randy Hulet 是其研究生，并描述其在实验室完成抑制自发辐射实验；为既有博士阶段研究师长关系补充本人叙述。论文正式 advisor 字段仍待核。 [原档 1](https://infinite.mit.edu/video/daniel-kleppner/)
 ## 师承
 
 - 博士阶段研究师长：[[师承人物 - Daniel Kleppner|Daniel Kleppner]]。[MIT 介绍](https://news.mit.edu/1995/bose-einstein-1129)明确其 MIT 1984 博士研究 under Kleppner；[Utrecht 经历介绍](https://webspace.science.uu.nl/~stoof101/hulet.html)称博士在 Kleppner 组。博士阶段研究师长已证，学位论文正式 advisor 字段待核。

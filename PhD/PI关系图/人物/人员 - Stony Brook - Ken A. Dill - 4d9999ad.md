@@ -18,6 +18,7 @@
 - 研究方向：[[已核实方向 - 生物物理|生物物理]] · [[已核实方向 - 统计力学|统计力学]] · [[已核实方向 - 蛋白质折叠|蛋白质折叠]]。
 - Stony Brook 物理与化学杰出教授，研究蛋白质折叠及生物系统的统计物理。 [来源](https://www.stonybrook.edu/experts/profile/ken-dill)
 
+- Dill 2018 年本人自传写明在 UC San Diego 的博士研究与 Bruno H. Zimm 一同开展，并描述在其组内完成 DNA 测量装置。自传也列 Stanford 与 Paul J. Flory 共事的博士后时段为 1979–1981。两条已有阶段研究师长关系获得本人原文支持，正式导师职衔待核。 [原档 1](https://s3.amazonaws.com/dillgroupweb/papers/acs.jpcb.8b02469.pdf)
 ## 师承
 
 - 博士阶段研究师长：[[师承人物 - Bruno H. Zimm|Bruno H. Zimm]]。[来源](https://electronicsandbooks.com/edt/manual/Magazine/C/Chemical%20Reviews%20US/1989%20%28Vol%2089%29/No02%28279_430%29/331_346.pdf) 证据：Dill 1989 年论文作者简介称其 1978 年在 UC San Diego 获生物学博士时与 Bruno H. Zimm 共事；正式论文导师称谓待学位记录核实；关系类型可信度：高。
@@ -41,6 +42,7 @@
 - 页面读取失败 [网页](https://doi.org/10.1146/annurev-biophys-022224-110227)：Internal Error () URL [网址略] is not accessible via this tool.；待重试。
 - 页面读取失败 [网页](https://pubmed.ncbi.nlm.nih.gov/29847955/)：Cache miss；待重试。
 - 页面读取失败 [网页](https://pubmed.ncbi.nlm.nih.gov/29847956/)：Cache miss；待重试。
+- 已读取来源页 [网页](https://s3.amazonaws.com/dillgroupweb/papers/acs.jpcb.8b02469.pdf)（2026-11-19T19:36:37.115Z）：Ken A. Dill, Autobiography, J. Phys. Chem. B 2018, p. 5263. “I undertook my PhD research in biophysics with Bruno H Zimm”. Stanford postdoctoral work took place in 1979–1981 with Paul J. Flory.（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.annualreviews.org/content/journals/10.1146/annurev-biophys-022224-110227?TRACK=RSS)（2026-11-03T04:09:28.484Z）：Ken A. Dill. 2026. Seeking Biology's Physics Stories: Simplify, Simplify. Annual Review of Biophysics 55:1-15. https://doi.org/10.1146/annurev-biophys-022224-110227†doi.org This work is licensed under（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.stonybrook.edu/commcms/icbdd/news)（2026-11-03T04:09:41.821Z）：With more than 30 publications in journals such as Science Advances, PNAS, JCI, and Advanced Science, along with teaching experience, mentoring of undergraduate and master’s students, and contribution（身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

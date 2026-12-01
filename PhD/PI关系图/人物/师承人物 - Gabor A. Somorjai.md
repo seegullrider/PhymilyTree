@@ -11,3 +11,4 @@
 - 博士课题组成员：[[人员 - Johns Hopkins - David Gracias - df7a6c3f|David Gracias]]。[来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC3078552/) 本人 Hopkins 组履历把 Berkeley 博士与 Harvard 博后分别连到 Somorjai 与 Whitesides 两个实验室。作者传记分别以 with 写 Berkeley 博士与 Harvard 博后具名关系。Somorjai 标博士课题组负责人，Whitesides 既有博后研究关联保留，两者正式导师职衔继续核。 [本人 Hopkins 组履历](https://graciaslab.johnshopkins.edu/people/)
 - 博士生：[[人员 - MIT - Sylvia Teresse Ceyer - d83ea87d|Sylvia Teresse Ceyer]]。[来源](https://web.mit.edu/science/newsletters/sos_fall2010.pdf) 证据：MIT 采访中 Ceyer 说 Berkeley 博士 under the advisement of Y. T. Lee and G. A. Somorjai；关系类型可信度：高。
 [建立节点的来源](https://web.mit.edu/science/newsletters/sos_fall2010.pdf)。
+- 博士生：[[人员 - Rutgers - Eric Garfunkel - fdd93f57|Eric Garfunkel]]。Garfunkel 1983 年 Berkeley 博士论文 LBL-16594 致谢第 ix 页明确称 Gabor A. Somorjai 为 my advisor。Rutgers 履历确认 Berkeley 化学博士及 1983 年份。 [原档 1](https://fischer-tropsch.org/DOE/DOE_reports/16594/lbl-16594.pdf)

@@ -11,5 +11,5 @@
 - 博士生：[[人员 - NYU - Stefano Martiniani - b0f384cb|Stefano Martiniani]]。[来源](https://martinianilab.org/team/)
 - 博士后合作候选：[[人员 - Columbia - Angelo Cacciuto - e3e4eb4e|Angelo Cacciuto]]。[来源](https://derenyi.web.elte.hu/publ/force_barriers.pdf)
 - 博士生：[[人员 - Johns Hopkins - Tine Curk - 2fe7dc7a|Tine Curk]]。[Cambridge 论文目录](https://www.repository.cam.ac.uk/items/f7ac6291-da13-40f1-a263-7128aae53c2a)明确列 Advisor；[旧主页](https://tc387.github.io/)。
-- 博士生候选：[[人员 - Princeton - William M. Jacobs - 2c1d736f|William M. Jacobs]]。[来源](https://www.gatescambridge.org/wp-content/uploads/2020/04/yearbook_2010_web.pdf)
+- 博士生：[[人员 - Princeton - William M. Jacobs - 2c1d736f|William M. Jacobs]]。[来源](https://www.gatescambridge.org/wp-content/uploads/2020/04/yearbook_2010_web.pdf) 本人 Princeton CV 第 1 页 Training 栏将 Cambridge 2010–2014 博士研究 Adviser 列为 Daan Frenkel，Harvard 2014–2019 博士后 Adviser 列为 Eugene Shakhnovich。 [原档 1](https://jacobs.princeton.edu/william_m_jacobs_cv.pdf)
 [建立节点的来源](https://www.gatescambridge.org/wp-content/uploads/2020/04/yearbook_2010_web.pdf)。

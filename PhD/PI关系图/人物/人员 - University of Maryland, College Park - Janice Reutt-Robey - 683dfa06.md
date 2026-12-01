@@ -40,6 +40,7 @@
 - 已读取来源页 [网页](https://bpb-us-e2.wpmucdn.com/sites.utdallas.edu/dist/8/964/files/Chabal_CV-2017.pdf)（2026-11-10T05:56:16.335Z）：Chabal 的博士后指导名册具名 Janice Reutt-Robey。（身份及关系仍待核）。
 - 已读取来源页 [网页](https://chem.umd.edu/news/chemistry-and-biochemistry-professor-janice-reutt-robey-retires)（2026-11-13T07:39:15.363Z）：When Janice Reutt-Robey first arrived at the University of Maryland in 1988, the Department of Chemistry and Biochemistry had only one core research facility. Now, as she retires after 37 years on the（身份及关系仍待核）。
 - 已读取来源页 [网页](https://chem.umd.edu/people/janice-reutt-robey)（2026-11-10T05:56:16.335Z）：Maryland 化学系教师原档列 Berkeley 博士及 Bell Labs 博后。（身份及关系仍待核）。
+- 页面读取失败 [网页](https://escholarship.org/uc/item/6bv0j697)：Cache miss；待重试。
 - 已读取来源页 [网页](https://www.academiccatalog.umd.edu/graduate/faculty/)（2026-11-03T06:08:10.628Z）：Abed  | Eyad  | Full Member  | B.S., Massachusetts Institute of Technology, 1979; M.S., University of California-Berkeley, 1981; Ph.D., 1982. GCEN Academic Advisor for Systems Engineering  | Professor（身份及关系仍待核）。
 - 已读取来源页 [网页](https://yuchen-niu.com/)（2026-11-03T06:08:21.515Z）：I'm a physical chemist finishing my Ph.D. with Prof. Janice Reutt-Robey at the University of Maryland. My thesis, Chemo-Structural Evolution of Lithium-Rich Surfaces under Driven Conditions, resolves （身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->

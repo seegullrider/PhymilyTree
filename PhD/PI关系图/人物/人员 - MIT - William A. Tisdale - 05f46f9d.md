@@ -21,7 +21,7 @@
 ## 师承
 
 - 博士生：[[人员 - UC Irvine - Elizabeth M. Y. Lee - 8955711c|Elizabeth M. Y. Lee]]。[来源](https://www.colorado.edu/chbe/2022/02/07/faculty-candidate-seminar-elizabeth-lee) 证据：Colorado 2022 年本人求职讲座简介明确称 MIT 博士由 William Tisdale 与 Adam Willard 共同指导；关系类型可信度：高。
-- 博士后阶段研究者：[[人员 - Stanford - Daniel Congreve - 0e53859a|Daniel Congreve]]。[来源](https://engineering.stanford.edu/people/dan-congreve) [补充来源](https://engineering.stanford.edu/people/dan-congreve) 证据：Stanford 本人简介称其 MIT 博后 with Will Tisdale，未明确正式 advisor；关系类型可信度：中。
+- 博士后研究者：[[人员 - Stanford - Daniel Congreve - 0e53859a|Daniel Congreve]]。[来源](https://engineering.stanford.edu/people/dan-congreve) [补充来源](https://engineering.stanford.edu/people/dan-congreve) 证据：Stanford 本人简介称其 MIT 博后 with Will Tisdale，Tisdale 本人 CV 明确将其列为 supervised postdoctoral associate。 William A. Tisdale 本人 CV 在 Supervised Postdoctoral Associates 已完成名单列 Dan Congreve、2015–2016 年，明确记录博士后指导关系。 [原档 1](https://tisdalelab.mit.edu/wp-content/uploads/2024/04/240325-Tisdale-CV.pdf)
 - 博士导师：[[人员 - Columbia - Xiaoyang Zhu - a129f914|Xiaoyang Zhu]]。[来源](https://ilpstex.mit.edu/en/content/faculty-profiles/william-a-tisdale)
 - 博士导师：[[师承人物 - David J. Norris|David J. Norris]]。[来源](https://ilpstex.mit.edu/en/content/faculty-profiles/william-a-tisdale)
 - 博士导师：[[人员 - NYU - Eray Aydil - 75800415|Eray Aydil]]。[来源](https://ilpstex.mit.edu/en/content/faculty-profiles/william-a-tisdale)

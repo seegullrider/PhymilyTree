@@ -21,8 +21,8 @@
 ## 师承
 
 - 博士生：[[人员 - Rice - Shiming Lei - a190c253|Shiming Lei]]。[来源](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/f/2996/files/2024/05/Gopalan-CV-May-8-2024.pdf) 证据：Gopalan 本人 CV 的 ADVISING 已毕业论文名单明确列出 Shiming Lei 的 2017 年博士论文；关系类型可信度：高。
-- 博士阶段研究师长：[[师承人物 - Rishi Raj|Rishi Raj]]。[来源](https://www.colorado.edu/mechanical/2019/07/30/pioneer-flash-sintering-and-professor-rishi-raj-honored-storied-career)
-- 核查边界：Colorado 2019 文章称 Gopalan 为 Rishi Raj 前学生，Raj 1975–1996 在 Cornell；[本人 CV](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/f/2996/files/2022/11/Gopalan-CV-November-11-2022-for-SS.pdf)证实其 1995 Cornell 博士，[研讨会日程](https://www.k-state.edu/pire/pdc_workshop/2019%20PIRE-workshop-schedule-card.pdf)列其回顾与 Raj 的 Cornell 时期。综合时间把 Raj 保守标博士阶段研究师长；文章未明言论文导师，仍须核论文。本人在 CMU 与 Los Alamos 两段博士后均未列师长。注意与 Ohio State 生化学者 Venkat Gopalan 同名且不同人。
+- 博士导师：[[师承人物 - Rishi Raj|Rishi Raj]]。[来源](https://www.colorado.edu/mechanical/2019/07/30/pioneer-flash-sintering-and-professor-rishi-raj-honored-storied-career) Rishi Raj 本人网页的 Ph.D. Students (Thesis Supervision) 名单明确列 V. Gopalan (Penn State)；既有 Cornell 博士时间、方向及 Colorado 校方前学生报道支持身份对应。论文原卷导师栏仍可补核。 [原档 1](https://www.rishirajboulder.com/rishirajboulder_old/page_People_Current_All_Ph.DStudents.html)
+- 核查边界：Colorado 2019 文章称 Gopalan 为 Rishi Raj 前学生，Raj 1975–1996 在 Cornell；[本人 CV](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/f/2996/files/2022/11/Gopalan-CV-November-11-2022-for-SS.pdf)证实其 1995 Cornell 博士，[研讨会日程](https://www.k-state.edu/pire/pdc_workshop/2019%20PIRE-workshop-schedule-card.pdf)列其回顾与 Raj 的 Cornell 时期。Raj 本人博士论文指导名单列 V. Gopalan（Penn State），按博士论文指导者登记；论文原卷仍可补核。本人在 CMU 与 Los Alamos 两段博士后均未列师长。注意与 Ohio State 生化学者 Venkat Gopalan 同名且不同人。 继续核两段博士后研究的指导者。
 
 
 - 博士共同指导学生：[[师承人物 - Debangshu Mukherjee|Debangshu Mukherjee]]。[本人 CV](https://www.ornl.gov/sites/default/files/2020-09/CV_DebangshuMukherjee.pdf)分别明确 Penn State 博士与 BU 硕士的共同论文导师；此边仅表示博士阶段。关系类型可信度：高。

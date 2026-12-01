@@ -21,8 +21,8 @@
 ## 师承
 
 - 博士导师：[[师承人物 - Lorenz Kramer|Lorenz Kramer]]。[Bayreuth 学位档案](https://www.maphin.uni-bayreuth.de/de/forschung/schriften/1989/index.html) 证据：1989 年博士论文记录列其由 Lorenz Kramer 指导（Betreut von）。关系类型可信度：高。
-- 博士后课题组：[[师承人物 - Guenter Ahlers|Guenter Ahlers]]。[ENS Lyon 荣誉博士介绍](https://www.ens-lyon.fr/sites/default/files/2018-03/Livret_BODENSCHATZ_OTTERSEN.pdf) 证据：介绍明确其 1989 年以博士后身份加入 Santa Barbara 的 Ahlers 组；未使用正式 advisor 称谓。关系类型可信度：高。
-- 核查边界：Ahlers 为博士后课题组负责人，按所在课题组标注。
+- 博士后导师：[[师承人物 - Guenter Ahlers|Guenter Ahlers]]。[ENS Lyon 荣誉博士介绍](https://www.ens-lyon.fr/sites/default/files/2018-03/Livret_BODENSCHATZ_OTTERSEN.pdf) 证据：介绍明确其 1989 年以博士后身份加入 Santa Barbara 的 Ahlers 组；该册仅列组属，另一份 ENS Lyon 荣誉博士公告明写受 Ahlers 指导。关系类型可信度：高。 ENS Lyon 荣誉博士公告明确写 Eberhard Bodenschatz 于 1989 年在 Santa Barbara 开始博士后并受 Guenter Ahlers 指导。本人 CV 将 UCSB 博士后列为 1989 年 10 月至 1992 年 6 月。 [原档 1](https://www.ens-lyon.fr/en/article/research/eberhard-bodenschatz-german-physicist) · [原档 2](https://www.ds.mpg.de/3659323/201008_CV_EB.pdf)
+- 核查边界：ENS Lyon 荣誉博士公告明确 Ahlers 指导其 UCSB 博士后，本人 CV 核起讫月份。
 
 <!-- PI-AUTO-SEARCH:START -->
 ## 自动检索线索（待人工核实）
@@ -38,5 +38,7 @@
   - [ACKNOWLEDGEMENTS](https://web.stanford.edu/~nto/docs/OuelletteThesis.pdf)：Published: 19.2 years ago; I am incredibly grateful for the support of my advisor, Eberhard Bodenschatz, whose sheer excitement for science is contagious. ... I also owe a huge debt of gratitude to Haitao Xu, without whom my thesis work wou（姓名字符串出现，仍须核对单位时间；关系未判定，可信度未评估）
 - 已读取来源页 [网页](https://physics.cornell.edu/eberhard-bodenschatz)（2026-11-04T08:37:33.116Z）：Lohse from Twente, Alain Pumir from ENS Lyon, Ray Shaw from the Michigan Tech., Holger Siebert from the Leibniz Institute for Tropospheric Research in Leipzig, and Joerg Schumacher from the Technical （身份及关系仍待核）。
 - 页面读取失败 [网页](https://voltron.as.cornell.edu/eberhard-bodenschatz)：Cache miss；待重试。
+- 已读取来源页 [网页](https://www.ds.mpg.de/3659323/201008_CV_EB.pdf)（2026-11-19T16:35:52.278Z）：Eberhard Bodenschatz, CV. “Oct. 1989 - June 1992 Postdoctoral Associate, University of California, Santa Barbara, CA, USA”.（身份及关系仍待核）。
+- 已读取来源页 [网页](https://www.ens-lyon.fr/en/article/research/eberhard-bodenschatz-german-physicist)（2026-11-19T16:35:52.278Z）：ENS de Lyon, honorary doctorate announcement. “joined a post-doctorate under the supervision of Guenter Ahlers in 1989 in Santa Barbara.”（身份及关系仍待核）。
 - 已读取来源页 [网页](https://www.lassp.cornell.edu/people/eberhard-bodenschatz)（2026-11-04T08:37:23.332Z）：Lohse from Twente, Alain Pumir from ENS Lyon, Ray Shaw from the Michigan Tech., Holger Siebert from the Leibniz Institute for Tropospheric Research in Leipzig, and Joerg Schumacher from the Technical （身份及关系仍待核）。
 <!-- PI-AUTO-SEARCH:END -->
